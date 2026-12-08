@@ -35,6 +35,22 @@ XUSCORD is a derivative work of [Fluxer](https://github.com/fluxerapp/fluxer)
   package names and macOS compiled icons (`AppIcon.icns`, `Assets.car`),
   because changing them touches signing, auto-update and deep links.
 
+## Own domain (no dependency on Fluxer servers)
+
+All addresses that used to point at Fluxer's servers (API, web app, media,
+invite/gift/theme links, trusted domains, desktop download and package
+origins, feedback link) now derive from one line:
+
+    packages/instance_bootstrap/src/XuscordDomain.ts  ->  XUSCORD_DOMAIN
+
+It defaults to `xuscord.invalid` (a reserved name that can never be
+registered), so an unconfigured build cannot talk to anyone's server. When you
+have a domain, change that single value, rebuild, and run your own instance
+(see `deploy/docker`). Fluxer's old-domain migration lists were emptied.
+
+Still pointing at upstream text/links, to review later: help-center and docs
+links in the UI, `fluxer_docs`, release/update feeds in the desktop packaging.
+
 ## Not verified
 
 The build tooling (pnpm, Rust) could not be run in the environment where these

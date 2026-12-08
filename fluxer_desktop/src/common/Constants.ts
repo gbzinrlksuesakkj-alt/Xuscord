@@ -7,6 +7,7 @@ import {
 	DESKTOP_LOCAL_APP_SCHEME,
 	DESKTOP_LOCAL_APP_URL,
 } from '@fluxer/desktop_ipc/src/LocalAppRouteContract';
+import {XUSCORD_DOMAIN} from '@fluxer/instance_bootstrap/src/XuscordDomain';
 
 const CHANNEL_APP_PROTOCOLS: Record<BuildChannel, string> = {
 	stable: 'fluxer',
@@ -14,8 +15,8 @@ const CHANNEL_APP_PROTOCOLS: Record<BuildChannel, string> = {
 	development: 'fluxer-development',
 };
 export const APP_PROTOCOL = CHANNEL_APP_PROTOCOLS[BUILD_CHANNEL];
-export const STABLE_APP_URL = 'https://web.fluxer.app';
-const CANARY_APP_URL = 'https://web.canary.fluxer.app';
+export const STABLE_APP_URL = `https://${XUSCORD_DOMAIN}`;
+const CANARY_APP_URL = `https://canary.${XUSCORD_DOMAIN}`;
 const DEVELOPMENT_APP_URL = 'http://localhost:8088';
 export const CHANNEL_APP_URLS: Record<BuildChannel, string> = {
 	stable: STABLE_APP_URL,
@@ -24,12 +25,12 @@ export const CHANNEL_APP_URLS: Record<BuildChannel, string> = {
 };
 export const LOCAL_DEVELOPMENT_INSTANCE_URL = BUILD_CHANNEL === 'development' ? DEVELOPMENT_APP_URL : null;
 export const DOWNLOAD_PAGE_URLS: Record<BuildChannel, string> = {
-	stable: 'https://fluxer.com/download',
-	canary: 'https://canary.fluxer.com/download',
+	stable: `https://${XUSCORD_DOMAIN}/download`,
+	canary: `https://canary.${XUSCORD_DOMAIN}/download`,
 	development: 'http://localhost:8088/download',
 };
-export const STABLE_MIGRATED_APP_ORIGIN = 'https://fluxer.com';
-export const CANARY_MIGRATED_APP_ORIGIN = 'https://canary.fluxer.com';
+export const STABLE_MIGRATED_APP_ORIGIN = `https://${XUSCORD_DOMAIN}`;
+export const CANARY_MIGRATED_APP_ORIGIN = `https://canary.${XUSCORD_DOMAIN}`;
 export const DESKTOP_APP_SCHEME = DESKTOP_LOCAL_APP_SCHEME;
 export const DESKTOP_APP_HOST = DESKTOP_LOCAL_APP_HOST;
 export const DESKTOP_APP_ORIGIN = DESKTOP_LOCAL_APP_ORIGIN;
