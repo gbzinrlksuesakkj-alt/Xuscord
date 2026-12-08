@@ -51,6 +51,20 @@ have a domain, change that single value, rebuild, and run your own instance
 Still pointing at upstream text/links, to review later: help-center and docs
 links in the UI, `fluxer_docs`, release/update feeds in the desktop packaging.
 
+## Try it from a phone (GitHub Codespaces)
+
+The repository already ships a complete dev environment (Postgres, Valkey,
+NATS, LiveKit, Meilisearch, Mailpit) in `.devcontainer/`. In your fork:
+
+1. Open `github.com/<you>/Xuscord`, tap **Code** > **Codespaces** > **Create
+   codespace on main**. Choose a machine with at least 4 cores / 8 GB.
+2. Wait for the first build (it can take 10 to 20 minutes).
+3. Open the **Ports** tab and open port **8088** ("XUSCORD dev proxy").
+4. Stop the codespace when done (**Codespaces** list > **...** > **Stop**) to save
+   your free monthly hours.
+
+Not verified: this was configured without being able to run it.
+
 ## Not verified
 
 The build tooling (pnpm, Rust) could not be run in the environment where these
