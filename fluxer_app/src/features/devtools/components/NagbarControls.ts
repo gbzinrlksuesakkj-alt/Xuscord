@@ -13,7 +13,7 @@ const DESKTOP_DOWNLOAD_NAGBAR_DESCRIPTOR = msg({
 const MOBILE_APP_NAGBAR_DESCRIPTOR = msg({
 	message: 'Mobile app nagbar',
 	comment:
-		'Developer / debug surface — keep terse and technical. Label in the developer Nagbar controls panel for the banner that points to the Fluxer app on the App Store and Google Play.',
+		'Developer / debug surface — keep terse and technical. Label in the developer Nagbar controls panel for the banner that points to the XUSCORD app on the App Store and Google Play.',
 });
 const COMMUNITY_MEMBERSHIP_CTA_NAGBAR_DESCRIPTOR = msg({
 	message: 'Community membership CTA nagbar',

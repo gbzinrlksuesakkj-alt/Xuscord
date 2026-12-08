@@ -5,7 +5,7 @@ import type React from 'react';
 
 export const APPLICATION_ICON_DESCRIPTOR = msg({
 	message: '{productName} application icon',
-	comment: 'Accessible label for the Fluxer application icon.',
+	comment: 'Accessible label for the XUSCORD application icon.',
 });
 
 export const FluxerIconMark = (props: React.SVGProps<SVGSVGElement>) => (

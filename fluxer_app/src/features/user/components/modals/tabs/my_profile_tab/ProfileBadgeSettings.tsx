@@ -43,7 +43,7 @@ const BADGES_LOAD_FAILED_DESCRIPTOR = msg({
 const SHOW_BADGE_DESCRIPTOR = msg({
 	message: 'Show {badgeLabel} on your profile',
 	comment:
-		'Screen reader label for the switch next to one badge in the "Badges" profile settings. {badgeLabel} is the badge name, such as "Fluxer Staff" or "Operator Pass since November 14, 2026".',
+		'Screen reader label for the switch next to one badge in the "Badges" profile settings. {badgeLabel} is the badge name, such as "XUSCORD Staff" or "Operator Pass since November 14, 2026".',
 });
 const FILTER_BADGES_DESCRIPTOR = msg({
 	message: 'Filter badges',

@@ -34,7 +34,7 @@ const WALL_NAME_REQUIRED_DESCRIPTOR = msg({
 const WALL_NAME_REJECTED_DESCRIPTOR = msg({
 	message: "We can't show this name on the Operators' wall. Please choose another one.",
 	comment:
-		"Error under the Operators' wall name field when the server turned the name down, for example because it looks like it comes from Fluxer or another brand. Never say which rule matched.",
+		"Error under the Operators' wall name field when the server turned the name down, for example because it looks like it comes from XUSCORD or another brand. Never say which rule matched.",
 });
 const WALL_NAME_TOO_LONG_DESCRIPTOR = msg({
 	message: 'Use 32 characters or fewer.',

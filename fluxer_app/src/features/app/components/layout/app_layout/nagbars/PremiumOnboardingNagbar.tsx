@@ -27,7 +27,7 @@ import {useCallback, useMemo} from 'react';
 const PREMIUM_ONBOARDING_DEFAULT_MESSAGE_DESCRIPTOR = msg({
 	message: 'Welcome to {premiumProductFullName}. See all {premiumProductName} features and manage your subscription.',
 	comment:
-		'Premium onboarding nagbar body. {premiumProductFullName} is the full premium product name, such as Fluxer Plutonium. {premiumProductName} is the short product name.',
+		'Premium onboarding nagbar body. {premiumProductFullName} is the full premium product name, such as XUSCORD Plutonium. {premiumProductName} is the short product name.',
 });
 const PREMIUM_ONBOARDING_VISIONARY_MESSAGE_DESCRIPTOR = msg({
 	message:

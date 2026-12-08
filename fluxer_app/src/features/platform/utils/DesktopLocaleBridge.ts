@@ -17,7 +17,7 @@ import {msg} from '@lingui/core/macro';
 
 const ABOUT_DESCRIPTOR = msg({
 	message: 'About {appName}',
-	comment: 'Desktop app menu item. Opens the About panel. {appName} is the desktop app name (typically Fluxer).',
+	comment: 'Desktop app menu item. Opens the About panel. {appName} is the desktop app name (typically XUSCORD).',
 });
 const PREFERENCES_DESCRIPTOR = msg({
 	message: 'Preferences...',
@@ -147,7 +147,7 @@ const HELP_DESCRIPTOR = msg({
 });
 const WEBSITE_DESCRIPTOR = msg({
 	message: 'Website',
-	comment: 'Native Help submenu item that opens the Fluxer marketing website.',
+	comment: 'Native Help submenu item that opens the XUSCORD marketing website.',
 });
 const REPORT_ISSUE_DESCRIPTOR = msg({
 	message: 'Report issue',
@@ -239,12 +239,12 @@ const CHECK_FOR_UPDATES_DESCRIPTOR = msg({
 const RELOAD_TO_UPDATE_DESCRIPTOR = msg({
 	message: 'Reload {appName} to update',
 	comment:
-		'Tray menu item shown only while a downloaded update of the app files is waiting. Clicking it reloads the window to apply it. {appName} is the desktop app name (typically Fluxer).',
+		'Tray menu item shown only while a downloaded update of the app files is waiting. Clicking it reloads the window to apply it. {appName} is the desktop app name (typically XUSCORD).',
 });
 const RESTART_TO_UPDATE_DESCRIPTOR = msg({
 	message: 'Restart {appName} to update',
 	comment:
-		'Tray menu item shown only while a downloaded update of the desktop app itself is waiting. Clicking it restarts the app to apply it. {appName} is the desktop app name (typically Fluxer).',
+		'Tray menu item shown only while a downloaded update of the desktop app itself is waiting. Clicking it restarts the app to apply it. {appName} is the desktop app name (typically XUSCORD).',
 });
 const CHECK_FOR_UPDATES_MENU_DESCRIPTOR = msg({
 	message: 'Check for updates...',
@@ -293,12 +293,12 @@ const UPDATE_MANUAL_DETAIL_DESCRIPTOR = msg({
 const UPDATE_MANAGED_DETAIL_DESCRIPTOR = msg({
 	message: 'Update {appName} with your package manager, or download the new version.',
 	comment:
-		'Native desktop dialog body under the headline announcing a new version, shown on a Linux install managed by a package manager such as a deb, rpm or AUR package. {appName} is the desktop app name (typically Fluxer).',
+		'Native desktop dialog body under the headline announcing a new version, shown on a Linux install managed by a package manager such as a deb, rpm or AUR package. {appName} is the desktop app name (typically XUSCORD).',
 });
 const UPDATE_FLATPAK_DETAIL_DESCRIPTOR = msg({
 	message: 'Update {appName} from your software center.',
 	comment:
-		'Native desktop dialog body under the headline announcing a new version, shown on a Flatpak install. {appName} is the desktop app name (typically Fluxer).',
+		'Native desktop dialog body under the headline announcing a new version, shown on a Flatpak install. {appName} is the desktop app name (typically XUSCORD).',
 });
 const UPDATE_OPEN_SOFTWARE_CENTER_DESCRIPTOR = msg({
 	message: 'Open software center',
@@ -428,12 +428,12 @@ const UNREAD_MESSAGES_COUNT_DESCRIPTOR = msg({
 const APP_STORE_UNREADABLE_TITLE_DESCRIPTOR = msg({
 	message: '{appName} cannot open its local data',
 	comment:
-		'Title of the native error dialog shown when the desktop app cannot open the local data store it used before. {appName} is the desktop app name (typically Fluxer).',
+		'Title of the native error dialog shown when the desktop app cannot open the local data store it used before. {appName} is the desktop app name (typically XUSCORD).',
 });
 const APP_STORE_UNREADABLE_MESSAGE_DESCRIPTOR = msg({
 	message: '{appName} cannot open the local data it saved on this computer.',
 	comment:
-		'Main message of the native error dialog shown when the desktop app cannot open its local data store. {appName} is the desktop app name (typically Fluxer).',
+		'Main message of the native error dialog shown when the desktop app cannot open its local data store. {appName} is the desktop app name (typically XUSCORD).',
 });
 const APP_STORE_UNREADABLE_UNCHANGED_DESCRIPTOR = msg({
 	message: 'Your accounts and settings have not been changed or deleted.',
@@ -442,7 +442,7 @@ const APP_STORE_UNREADABLE_UNCHANGED_DESCRIPTOR = msg({
 const APP_STORE_UNREADABLE_ADVICE_DESCRIPTOR = msg({
 	message: 'Quit {appName}, make sure no other copy is running, and open it again.',
 	comment:
-		'Detail line in the native dialog shown when the desktop app cannot open its local data store. {appName} is the desktop app name (typically Fluxer).',
+		'Detail line in the native dialog shown when the desktop app cannot open its local data store. {appName} is the desktop app name (typically XUSCORD).',
 });
 const APP_STORE_UNREADABLE_DETAILS_DESCRIPTOR = msg({
 	message: 'Details: {reason}',
@@ -476,7 +476,7 @@ const SHOW_STORE_FOLDER_DESCRIPTOR = msg({
 const FAILED_TO_START_DESCRIPTOR = msg({
 	message: '{appName} failed to start',
 	comment:
-		'Title of the native error dialog shown when the desktop app cannot boot. {appName} is the desktop app name (typically Fluxer).',
+		'Title of the native error dialog shown when the desktop app cannot boot. {appName} is the desktop app name (typically XUSCORD).',
 });
 const APP_LOAD_FAILED_TITLE_DESCRIPTOR = msg({
 	message: "Can't connect",
@@ -486,7 +486,7 @@ const APP_LOAD_FAILED_TITLE_DESCRIPTOR = msg({
 const APP_LOAD_FAILED_MESSAGE_DESCRIPTOR = msg({
 	message: "{appName} can't connect to its servers. It will keep trying in the background.",
 	comment:
-		'Body of the native dialog shown when the desktop app has repeatedly failed to load. {appName} is the desktop app name (typically Fluxer). The app keeps retrying on its own while the dialog is open.',
+		'Body of the native dialog shown when the desktop app has repeatedly failed to load. {appName} is the desktop app name (typically XUSCORD). The app keeps retrying on its own while the dialog is open.',
 });
 const LINUX_ENTRY_GENERIC_NAME_DESCRIPTOR = msg({
 	message: 'Instant Messenger',
@@ -520,12 +520,12 @@ const BRING_ALL_TO_FRONT_DESCRIPTOR = msg({
 const TRAY_TOOLTIP_WITH_UNREAD_DESCRIPTOR = msg({
 	message: '{appName} - {description}',
 	comment:
-		'Tooltip on the desktop tray or menu bar icon while there are unread messages. {appName} is the desktop app name (typically Fluxer). {description} is the unread summary, such as "Unread messages: 3". Change the separator only if your language needs it.',
+		'Tooltip on the desktop tray or menu bar icon while there are unread messages. {appName} is the desktop app name (typically XUSCORD). {description} is the unread summary, such as "Unread messages: 3". Change the separator only if your language needs it.',
 });
 const QUICK_CSS_WINDOW_TITLE_DESCRIPTOR = msg({
 	message: '{appName} | Quick CSS',
 	comment:
-		'Title of the desktop window that holds the popped out Quick CSS editor. {appName} is the desktop app name (typically Fluxer). Use the same term for Quick CSS as in Settings > Themes.',
+		'Title of the desktop window that holds the popped out Quick CSS editor. {appName} is the desktop app name (typically XUSCORD). Use the same term for Quick CSS as in Settings > Themes.',
 });
 const SAVE_DIALOG_ALL_FILES_DESCRIPTOR = msg({
 	message: 'All files',
@@ -539,7 +539,7 @@ const SAVE_DIALOG_FILE_TYPE_DESCRIPTOR = msg({
 const SPLASH_WINDOW_TITLE_DESCRIPTOR = msg({
 	message: '{appName} Updater',
 	comment:
-		'Title of the small desktop window that checks for and installs updates before the app opens. {appName} is the desktop app name (typically Fluxer).',
+		'Title of the small desktop window that checks for and installs updates before the app opens. {appName} is the desktop app name (typically XUSCORD).',
 });
 const SPLASH_CHECKING_FOR_UPDATES_DESCRIPTOR = msg({
 	message: 'Checking for updates…',
@@ -572,7 +572,7 @@ const SPLASH_UPDATE_FAILED_DESCRIPTOR = msg({
 const SPLASH_SHELL_UPDATE_DOWNLOADING_DESCRIPTOR = msg({
 	message: 'Updating {appName}…',
 	comment:
-		'Status line in the desktop update window while a new version of the desktop app downloads. {appName} is the desktop app name (typically Fluxer).',
+		'Status line in the desktop update window while a new version of the desktop app downloads. {appName} is the desktop app name (typically XUSCORD).',
 });
 const SPLASH_SHELL_UPDATE_RESTARTING_DESCRIPTOR = msg({
 	message: 'Restarting to finish the update…',
@@ -586,17 +586,17 @@ const SPLASH_BLOCKED_UPDATE_REQUIRED_DESCRIPTOR = msg({
 const SPLASH_BLOCKED_UPDATE_UNREACHABLE_DESCRIPTOR = msg({
 	message: "Can't reach the {appName} update server",
 	comment:
-		'Status line in the desktop update window when the update server cannot be reached. {appName} is the desktop app name (typically Fluxer).',
+		'Status line in the desktop update window when the update server cannot be reached. {appName} is the desktop app name (typically XUSCORD).',
 });
 const SPLASH_BLOCKED_SHELL_UPDATE_DESCRIPTOR = msg({
 	message: 'A new version of {appName} is required',
 	comment:
-		'Status line in the desktop update window when this version of the desktop app is too old to continue. A Download update button is shown below. {appName} is the desktop app name (typically Fluxer).',
+		'Status line in the desktop update window when this version of the desktop app is too old to continue. A Download update button is shown below. {appName} is the desktop app name (typically XUSCORD).',
 });
 const SPLASH_BLOCKED_UNSUPPORTED_BUILD_DESCRIPTOR = msg({
 	message: 'This installation is incomplete. Reinstall {appName}',
 	comment:
-		'Status line in the desktop update window when the installed desktop app is missing files it needs to start. {appName} is the desktop app name (typically Fluxer).',
+		'Status line in the desktop update window when the installed desktop app is missing files it needs to start. {appName} is the desktop app name (typically XUSCORD).',
 });
 const SPLASH_LAUNCHING_DESCRIPTOR = msg({
 	message: 'Starting…',
@@ -659,7 +659,7 @@ const SPLASH_UPDATE_SERVER_UNREACHABLE_DESCRIPTOR = msg({
 	message:
 		"{appName} couldn't reach its update server to download app files. Check your internet connection, proxy or firewall. {appName} keeps retrying.",
 	comment:
-		'Explanation in the desktop update window when the update server cannot be reached and the app cannot open without an update. {appName} is the desktop app name (typically Fluxer).',
+		'Explanation in the desktop update window when the update server cannot be reached and the app cannot open without an update. {appName} is the desktop app name (typically XUSCORD).',
 });
 const SPLASH_NOT_ENOUGH_DISK_SPACE_DESCRIPTOR = msg({
 	message: 'Not enough disk space to install the update',

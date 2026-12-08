@@ -66,7 +66,7 @@ const FAILED_TO_SEND_FRIEND_REQUEST_PLEASE_TRY_AGAIN_DESCRIPTOR = msg({
 const SEND_A_FRIEND_REQUEST_TO_OR_USE_THE_DESCRIPTOR = msg({
 	message: 'Send a friend request to {userName}, or use the staff override to add them immediately.',
 	comment:
-		'Body of the staff-only add-friend confirmation modal. The staff override is a Fluxer-staff-only feature that bypasses the normal request flow. {userName} is the target user.',
+		'Body of the staff-only add-friend confirmation modal. The staff override is a XUSCORD-staff-only feature that bypasses the normal request flow. {userName} is the target user.',
 });
 const ADD_IMMEDIATELY_WITH_STAFF_OVERRIDE_DESCRIPTOR = msg({
 	message: 'Add immediately with staff override',

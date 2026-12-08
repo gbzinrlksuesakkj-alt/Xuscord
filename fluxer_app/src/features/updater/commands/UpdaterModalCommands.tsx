@@ -98,7 +98,7 @@ const OPEN_SOFTWARE_CENTER_DESCRIPTOR = msg({
 });
 const OPEN_DESKTOP_DOWNLOADS_DESCRIPTOR = msg({
 	message: 'Open desktop downloads',
-	comment: 'Button label that opens the Fluxer desktop downloads page in a browser.',
+	comment: 'Button label that opens the XUSCORD desktop downloads page in a browser.',
 });
 const UPDATE_CHECK_FAILED_DESCRIPTOR = msg({
 	message: "Couldn't check for updates",
@@ -122,7 +122,7 @@ const UP_TO_DATE_KEY = 'updater-up-to-date';
 const UNSUPPORTED_KEY = 'updater-unsupported';
 const ERROR_KEY = 'updater-error';
 
-function openSoftwareCenter(appId: string = isCanaryDesktop() ? 'app.fluxer.FluxerCanary' : 'app.fluxer.Fluxer'): void {
+function openSoftwareCenter(appId: string = isCanaryDesktop() ? 'app.fluxer.FluxerCanary' : 'app.fluxer.XUSCORD'): void {
 	void openExternalUrl(`appstream://${appId}`);
 }
 

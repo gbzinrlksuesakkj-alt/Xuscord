@@ -79,7 +79,7 @@ const MENTION_EVERYONE_PERMISSION_DESCRIPTION_DESCRIPTOR = msg({
 const USE_EXTERNAL_EMOJI_PERMISSION_DESCRIPTION_DESCRIPTOR = msg({
 	message: 'Use emoji from other communities.',
 	comment:
-		'Permission description in the role/permission editor for the Use External Emoji permission. "Other communities" means custom emoji uploaded in a different Fluxer community.',
+		'Permission description in the role/permission editor for the Use External Emoji permission. "Other communities" means custom emoji uploaded in a different XUSCORD community.',
 });
 const ADD_REACTIONS_PERMISSION_DESCRIPTION_DESCRIPTOR = msg({
 	message: 'Add new reactions to messages.',
@@ -158,7 +158,7 @@ const READ_MESSAGE_HISTORY_GUILD_PERMISSION_DESCRIPTION_DESCRIPTOR = msg({
 const USE_EXTERNAL_STICKERS_PERMISSION_DESCRIPTION_DESCRIPTOR = msg({
 	message: 'Use stickers from other communities.',
 	comment:
-		'Permission description in the role/permission editor for the Use External Stickers permission. "Other communities" means stickers uploaded in a different Fluxer community.',
+		'Permission description in the role/permission editor for the Use External Stickers permission. "Other communities" means stickers uploaded in a different XUSCORD community.',
 });
 const CONNECT_GUILD_PERMISSION_DESCRIPTION_DESCRIPTOR = msg({
 	message: 'Join voice channels and hear others.',
@@ -261,12 +261,12 @@ const MENTION_EVERYONE_CHANNEL_PERMISSION_DESCRIPTION_DESCRIPTOR = msg({
 const USE_EXTERNAL_EMOJI_CHANNEL_PERMISSION_DESCRIPTION_DESCRIPTOR = msg({
 	message: 'Use emoji from other communities in this channel.',
 	comment:
-		'Permission description in the channel-scoped permissions editor for the Use External Emoji permission. "Other communities" means custom emoji uploaded in a different Fluxer community.',
+		'Permission description in the channel-scoped permissions editor for the Use External Emoji permission. "Other communities" means custom emoji uploaded in a different XUSCORD community.',
 });
 const USE_EXTERNAL_STICKERS_CHANNEL_PERMISSION_DESCRIPTION_DESCRIPTOR = msg({
 	message: 'Use stickers from other communities in this channel.',
 	comment:
-		'Permission description in the channel-scoped permissions editor for the Use External Stickers permission. "Other communities" means stickers uploaded in a different Fluxer community.',
+		'Permission description in the channel-scoped permissions editor for the Use External Stickers permission. "Other communities" means stickers uploaded in a different XUSCORD community.',
 });
 const ADD_REACTIONS_CHANNEL_PERMISSION_DESCRIPTION_DESCRIPTOR = msg({
 	message: 'Add new reactions to messages in this channel.',

@@ -129,7 +129,7 @@ const DELETE_DESCRIPTOR = msg({
 const ALSO_REPORT_TO_SAFETY_TEAM_DESCRIPTOR = msg({
 	message: 'Also report this message to the {productName} Safety Team',
 	comment:
-		'Toggle-switch label in the moderator delete-message confirmation dialog. When enabled, confirming opens the report flow for the message, and the message is deleted when that flow ends. {productName} is the product name (e.g., Fluxer).',
+		'Toggle-switch label in the moderator delete-message confirmation dialog. When enabled, confirming opens the report flow for the message, and the message is deleted when that flow ends. {productName} is the product name (e.g., XUSCORD).',
 });
 const DELETE_PUBLISHED_MESSAGE_BODY_DESCRIPTOR = msg({
 	message:

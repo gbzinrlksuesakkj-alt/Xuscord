@@ -75,11 +75,11 @@ const COMMUNITY_DESCRIPTION_DESCRIPTOR = msg({
 const ALLOW_MATURE_CONTENT_ON_IOS_DESCRIPTOR = msg({
 	message: 'Allow 18+ content on iPhone and iPad',
 	comment:
-		'Switch in the sensitive content settings. Turns on 18+ communities and channels and the "Show" sensitive media option in the Fluxer app for iPhone and iPad.',
+		'Switch in the sensitive content settings. Turns on 18+ communities and channels and the "Show" sensitive media option in the XUSCORD app for iPhone and iPad.',
 });
 const ALLOW_MATURE_CONTENT_ON_IOS_DESCRIPTION_DESCRIPTOR = msg({
 	message:
-		'Lets you open communities and channels marked 18+ in the Fluxer app for iPhone and iPad, and choose "Show" for sensitive media there. You can only change this on the web or on desktop.',
+		'Lets you open communities and channels marked 18+ in the XUSCORD app for iPhone and iPad, and choose "Show" for sensitive media there. You can only change this on the web or on desktop.',
 	comment:
 		'Helper text under the "Allow 18+ content on iPhone and iPad" switch. "Show" is the sensitive media option name and must match its translation.',
 });
@@ -344,9 +344,9 @@ export const SensitiveContentTabContent: React.FC = observer(() => {
 					data-flx="user.privacy-safety-tab.sensitive-content-tab.sensitive-content-tab-content.media-blur-note"
 				>
 					{matureContentHelpUrl ? (
-						<Trans comment="Note in the sensitive content settings for people whose media in 18+ channels is blurred by default. The Fluxer app is the app for iPhone, iPad or Android.">
+						<Trans comment="Note in the sensitive content settings for people whose media in 18+ channels is blurred by default. The XUSCORD app is the app for iPhone, iPad or Android.">
 							Images and videos in 18+ channels start blurred. Click one to show it. If Apple or Google already knows
-							you're an adult, you can share that once in the settings of the Fluxer app for iPhone, iPad or Android to
+							you're an adult, you can share that once in the settings of the XUSCORD app for iPhone, iPad or Android to
 							skip the blur.{' '}
 							<ExternalLink
 								href={matureContentHelpUrl}
@@ -356,9 +356,9 @@ export const SensitiveContentTabContent: React.FC = observer(() => {
 							</ExternalLink>
 						</Trans>
 					) : (
-						<Trans comment="Note in the sensitive content settings for people whose media in 18+ channels is blurred by default. The Fluxer app is the app for iPhone, iPad or Android.">
+						<Trans comment="Note in the sensitive content settings for people whose media in 18+ channels is blurred by default. The XUSCORD app is the app for iPhone, iPad or Android.">
 							Images and videos in 18+ channels start blurred. Click one to show it. If Apple or Google already knows
-							you're an adult, you can share that once in the settings of the Fluxer app for iPhone, iPad or Android to
+							you're an adult, you can share that once in the settings of the XUSCORD app for iPhone, iPad or Android to
 							skip the blur.
 						</Trans>
 					)}

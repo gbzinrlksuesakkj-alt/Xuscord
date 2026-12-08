@@ -25,12 +25,12 @@ const COMMUNITY_VOICE_SESSION_RESTORE_MESSAGE_DESCRIPTOR = msg({
 	message:
 		'{productName} restarted while you were connected to the {channelName} channel in the {communityName} community.',
 	comment:
-		'Nagbar shown after the app restarts while the user was connected to a community voice channel. {productName} is Fluxer, {channelName} is the voice channel name, and {communityName} is the community name.',
+		'Nagbar shown after the app restarts while the user was connected to a community voice channel. {productName} is XUSCORD, {channelName} is the voice channel name, and {communityName} is the community name.',
 });
 const DIRECT_CALL_VOICE_SESSION_RESTORE_MESSAGE_DESCRIPTOR = msg({
 	message: '{productName} restarted while you were connected to the call in {directCallName}.',
 	comment:
-		'Nagbar shown after the app restarts while the user can reconnect to an active DM or group DM call. {productName} is Fluxer and {directCallName} is the DM or group DM display name.',
+		'Nagbar shown after the app restarts while the user can reconnect to an active DM or group DM call. {productName} is XUSCORD and {directCallName} is the DM or group DM display name.',
 });
 const NOT_NOW_DESCRIPTOR = msg({
 	message: 'Not now',

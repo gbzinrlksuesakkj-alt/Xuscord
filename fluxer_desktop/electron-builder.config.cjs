@@ -9,7 +9,7 @@ const {promisify} = require('node:util');
 const execFileAsync = promisify(execFile);
 const CHANNELS = {
 	stable: {
-		productName: 'Fluxer',
+		productName: 'XUSCORD',
 		linuxOptDirName: 'Fluxer',
 		artifactProductName: 'Fluxer',
 		appId: 'app.fluxer',
@@ -24,7 +24,7 @@ const CHANNELS = {
 		provisioningProfile: 'build_resources/profiles/Fluxer.provisionprofile',
 	},
 	canary: {
-		productName: 'Fluxer Canary',
+		productName: 'XUSCORD Canary',
 		linuxOptDirName: 'fluxer-canary',
 		artifactProductName: 'Fluxer-Canary',
 		appId: 'app.fluxer.canary',
@@ -32,14 +32,14 @@ const CHANNELS = {
 		packageName: 'fluxer_desktop_canary',
 		linuxPackageName: 'fluxer-canary',
 		linuxDesktopId: 'app.fluxer.FluxerDesktopCanary',
-		linuxComment: 'Canary build of Fluxer',
+		linuxComment: 'Canary build of XUSCORD',
 		protocolScheme: 'fluxer',
 		macEntitlements: 'build_resources/entitlements.mac.canary.plist',
 		notarize: true,
 		provisioningProfile: 'build_resources/profiles/Fluxer_Canary.provisionprofile',
 	},
 	development: {
-		productName: 'Fluxer Development',
+		productName: 'XUSCORD Development',
 		linuxOptDirName: 'fluxer-development',
 		artifactProductName: 'Fluxer-Development',
 		appId: 'app.fluxer.development',
@@ -47,7 +47,7 @@ const CHANNELS = {
 		packageName: 'fluxer_desktop_development',
 		linuxPackageName: 'fluxer-development',
 		linuxDesktopId: 'app.fluxer.FluxerDesktopDevelopment',
-		linuxComment: 'Development build of Fluxer',
+		linuxComment: 'Development build of XUSCORD',
 		protocolScheme: 'fluxer-development',
 		macEntitlements: 'build_resources/entitlements.mac.development.plist',
 		notarize: false,

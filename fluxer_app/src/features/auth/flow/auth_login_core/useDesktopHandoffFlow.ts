@@ -21,12 +21,12 @@ import {useCallback, useMemo, useRef, useState} from 'react';
 const HANDOFF_REQUEST_EXPIRED_DESCRIPTOR = msg({
 	message: 'This sign-in request expired or was cancelled in the {productName} app. Start again from the app.',
 	comment:
-		'Error in the browser when the sign-in request from the desktop app no longer exists, because it expired or the app cancelled it. productName is the app name, such as Fluxer.',
+		'Error in the browser when the sign-in request from the desktop app no longer exists, because it expired or the app cancelled it. productName is the app name, such as XUSCORD.',
 });
 const TYPED_CODE_NOT_FOUND_DESCRIPTOR = msg({
 	message: 'That code is not valid on {instanceHost}. Check the code in the {productName} app and try again.',
 	comment:
-		'Error in the browser when a code typed from the app is not found. instanceHost is the server the browser checked, such as api.fluxer.app. productName is the app name, such as Fluxer.',
+		'Error in the browser when a code typed from the app is not found. instanceHost is the server the browser checked, such as api.fluxer.app. productName is the app name, such as XUSCORD.',
 });
 const COULDN_T_VERIFY_THAT_CODE_PLEASE_TRY_AGAIN_DESCRIPTOR = msg({
 	message: "Couldn't verify that code. Try again.",
@@ -40,7 +40,7 @@ const INSTANCE_MISMATCH_DESCRIPTOR = msg({
 	message:
 		'This account is on {accountHost}, but the {productName} app is signing in to {requestHost}. Choose an account on {requestHost}.',
 	comment:
-		'Error in the browser when the chosen account belongs to a different server than the app that asked to sign in. accountHost and requestHost are server addresses. productName is the app name, such as Fluxer.',
+		'Error in the browser when the chosen account belongs to a different server than the app that asked to sign in. accountHost and requestHost are server addresses. productName is the app name, such as XUSCORD.',
 });
 
 const logger = new Logger('useDesktopHandoffFlow');

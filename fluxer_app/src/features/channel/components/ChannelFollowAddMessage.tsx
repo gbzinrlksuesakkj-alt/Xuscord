@@ -36,7 +36,7 @@ export const ChannelFollowAddMessage = observer(({message}: ChannelFollowAddMess
 		</CrosspostCommunityPopout>
 	);
 	const messageContent = (
-		<Trans comment="System message shown in a channel after someone makes it follow an announcement channel. The source is the follower webhook name, usually the source community and channel, for example 'Fluxer News #announcements'.">
+		<Trans comment="System message shown in a channel after someone makes it follow an announcement channel. The source is the follower webhook name, usually the source community and channel, for example 'XUSCORD News #announcements'.">
 			<SystemMessageUsername
 				key={author.id}
 				author={author}

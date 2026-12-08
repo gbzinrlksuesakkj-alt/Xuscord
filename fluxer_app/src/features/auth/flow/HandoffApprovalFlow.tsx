@@ -28,7 +28,7 @@ import {useCallback, useState} from 'react';
 const APP_CODE_LABEL_DESCRIPTOR = msg({
 	message: 'Code from the {productName} app',
 	comment:
-		'Label of the field in the browser where the user types the 12-character code shown in the desktop or mobile app. productName is the app name, such as Fluxer.',
+		'Label of the field in the browser where the user types the 12-character code shown in the desktop or mobile app. productName is the app name, such as XUSCORD.',
 });
 const SIGN_IN_DESCRIPTOR = msg({
 	message: 'Sign in',
@@ -55,20 +55,20 @@ function HandoffCode({code}: {code: string}) {
 function ApprovalTitle({handoff}: {handoff: DesktopHandoffFlow}) {
 	if (handoff.returnMethod === 'deep_link' || handoff.clientInfo?.device === 'desktop') {
 		return (
-			<Trans comment="Title of the browser page where the user approves signing in to the desktop app that opened it. PRODUCT_NAME is the app name, such as Fluxer.">
+			<Trans comment="Title of the browser page where the user approves signing in to the desktop app that opened it. PRODUCT_NAME is the app name, such as XUSCORD.">
 				Sign in to the {PRODUCT_NAME} desktop app
 			</Trans>
 		);
 	}
 	if (handoff.clientInfo?.device === 'mobile') {
 		return (
-			<Trans comment="Title of the browser page where the user approves signing in to the mobile app that asked for it. PRODUCT_NAME is the app name, such as Fluxer.">
+			<Trans comment="Title of the browser page where the user approves signing in to the mobile app that asked for it. PRODUCT_NAME is the app name, such as XUSCORD.">
 				Sign in to the {PRODUCT_NAME} mobile app
 			</Trans>
 		);
 	}
 	return (
-		<Trans comment="Title of the browser page where the user approves signing in to an app that asked for it. PRODUCT_NAME is the app name, such as Fluxer.">
+		<Trans comment="Title of the browser page where the user approves signing in to an app that asked for it. PRODUCT_NAME is the app name, such as XUSCORD.">
 			Sign in to the {PRODUCT_NAME} app
 		</Trans>
 	);
@@ -179,12 +179,12 @@ export function HandoffApprovalFlow({handoff, onRetry}: HandoffApprovalFlowProps
 		return (
 			<div className={styles.container} data-flx="auth.flow.handoff-approval-flow.container--2">
 				<h1 className={styles.title} data-flx="auth.flow.handoff-approval-flow.title">
-					<Trans comment="Title of the browser page where the user types the 12-character code the app shows under Signing in on another device. PRODUCT_NAME is the app name, such as Fluxer.">
+					<Trans comment="Title of the browser page where the user types the 12-character code the app shows under Signing in on another device. PRODUCT_NAME is the app name, such as XUSCORD.">
 						Enter the code from the {PRODUCT_NAME} app
 					</Trans>
 				</h1>
 				<p className={styles.description} data-flx="auth.flow.handoff-approval-flow.description">
-					<Trans comment="Explains where the code comes from, under the title of the browser page where it is typed. The code is shown by the app the user is signing in to, not by an app that is already signed in. &quot;Signing in on another device?&quot; is the label of a button in that app and must match its translation exactly. PRODUCT_NAME is the app name, such as Fluxer.">
+					<Trans comment="Explains where the code comes from, under the title of the browser page where it is typed. The code is shown by the app the user is signing in to, not by an app that is already signed in. &quot;Signing in on another device?&quot; is the label of a button in that app and must match its translation exactly. PRODUCT_NAME is the app name, such as XUSCORD.">
 						Open the {PRODUCT_NAME} app you're signing in to, select "Signing in on another device?" and type the code
 						it shows here. Only enter a code from a device you control.
 					</Trans>
@@ -254,7 +254,7 @@ export function HandoffApprovalFlow({handoff, onRetry}: HandoffApprovalFlowProps
 				{matchCode != null ? (
 					<div className={styles.matchCheck} data-flx="auth.flow.handoff-approval-flow.match-check">
 						<span data-flx="auth.flow.handoff-approval-flow.match-check-label">
-							<Trans comment="Shown above the code on the browser approval page when the app cannot be signed in automatically. PRODUCT_NAME is the app name, such as Fluxer.">
+							<Trans comment="Shown above the code on the browser approval page when the app cannot be signed in automatically. PRODUCT_NAME is the app name, such as XUSCORD.">
 								Make sure this code matches the one in the {PRODUCT_NAME} app.
 							</Trans>
 						</span>
@@ -289,11 +289,11 @@ export function HandoffApprovalFlow({handoff, onRetry}: HandoffApprovalFlowProps
 				</h1>
 				<p className={styles.description} data-flx="auth.flow.handoff-approval-flow.description--3">
 					{handoff.returnUrl != null ? (
-						<Trans comment="Shown after approving, when the browser has already handed the sign-in back to the desktop app. PRODUCT_NAME is the app name, such as Fluxer.">
+						<Trans comment="Shown after approving, when the browser has already handed the sign-in back to the desktop app. PRODUCT_NAME is the app name, such as XUSCORD.">
 							Go back to the {PRODUCT_NAME} app. You can close this tab.
 						</Trans>
 					) : (
-						<Trans comment="Shown after approving a sign-in for an app on another device, which signs in by itself shortly. PRODUCT_NAME is the app name, such as Fluxer.">
+						<Trans comment="Shown after approving a sign-in for an app on another device, which signs in by itself shortly. PRODUCT_NAME is the app name, such as XUSCORD.">
 							Go back to the {PRODUCT_NAME} app. It finishes signing in on its own.
 						</Trans>
 					)}
@@ -305,7 +305,7 @@ export function HandoffApprovalFlow({handoff, onRetry}: HandoffApprovalFlowProps
 						fitContainer
 						data-flx="auth.flow.handoff-approval-flow.button.open-app"
 					>
-						<Trans comment="Button on the browser page after approving that opens the desktop app again if it did not come to the front. PRODUCT_NAME is the app name, such as Fluxer.">
+						<Trans comment="Button on the browser page after approving that opens the desktop app again if it did not come to the front. PRODUCT_NAME is the app name, such as XUSCORD.">
 							Open {PRODUCT_NAME}
 						</Trans>
 					</Button>
@@ -328,7 +328,7 @@ export function HandoffApprovalFlow({handoff, onRetry}: HandoffApprovalFlowProps
 					</Trans>
 				</h1>
 				<p className={styles.description} data-flx="auth.flow.handoff-approval-flow.description--4">
-					<Trans comment="Shown after the user cancelled the sign-in request in the browser. PRODUCT_NAME is the app name, such as Fluxer.">
+					<Trans comment="Shown after the user cancelled the sign-in request in the browser. PRODUCT_NAME is the app name, such as XUSCORD.">
 						The {PRODUCT_NAME} app was not signed in. You can close this tab.
 					</Trans>
 				</p>

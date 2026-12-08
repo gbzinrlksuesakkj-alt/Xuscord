@@ -31,18 +31,18 @@ import {useCallback, useEffect} from 'react';
 
 const DEFAULT_EMOJI_DESCRIPTION_DESCRIPTOR = msg({
 	message: 'A default emoji. You can use it anywhere on {productName}.',
-	comment: 'Description of a built-in unicode emoji in the emoji info card. productName is the Fluxer product name.',
+	comment: 'Description of a built-in unicode emoji in the emoji info card. productName is the XUSCORD product name.',
 });
 const GUILD_EXPRESSION_ANYWHERE_DESCRIPTORS: Record<ExpressionKind, MessageDescriptor> = {
 	emoji: msg({
 		message: 'A custom emoji from this community. You can use it anywhere on {productName}.',
 		comment:
-			'Description of a custom emoji in the emoji info card when the viewer can use it outside the community. productName is the Fluxer product name.',
+			'Description of a custom emoji in the emoji info card when the viewer can use it outside the community. productName is the XUSCORD product name.',
 	}),
 	sticker: msg({
 		message: 'A custom sticker from this community. You can use it anywhere on {productName}.',
 		comment:
-			'Description of a custom sticker in the sticker info card when the viewer can use it outside the community. productName is the Fluxer product name.',
+			'Description of a custom sticker in the sticker info card when the viewer can use it outside the community. productName is the XUSCORD product name.',
 	}),
 };
 const GUILD_EXPRESSION_HERE_DESCRIPTORS: Record<ExpressionKind, MessageDescriptor> = {

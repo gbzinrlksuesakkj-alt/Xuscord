@@ -18,7 +18,7 @@ const BROWSERS_DO_NOT_LIST_CAMERAS_IN_THE_SCREEN_DESCRIPTOR = msg({
 const CAMERAS_AND_VIRTUAL_CAPTURE_DEVICES_ARE_SELECTED_HERE_DESCRIPTOR = msg({
 	message:
 		'Cameras and virtual capture devices are selected here in {productName}, not in the Wayland system picker. If nothing appears here, check permissions or connect a device.',
-	comment: 'Empty-state explanation in the screen-share picker devices tab on Linux/Wayland. {productName} is Fluxer.',
+	comment: 'Empty-state explanation in the screen-share picker devices tab on Linux/Wayland. {productName} is XUSCORD.',
 });
 const NO_CAPTURE_DEVICES_FOUND_DESCRIPTOR = msg({
 	message: 'No capture devices found',

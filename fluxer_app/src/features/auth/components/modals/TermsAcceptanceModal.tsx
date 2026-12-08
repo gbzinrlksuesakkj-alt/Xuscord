@@ -32,7 +32,7 @@ const GOT_IT_DESCRIPTOR = msg({
 const UPDATED_TERMS_AGREEMENT_DESCRIPTOR = msg({
 	message: 'By using {productName}, you agree to the updated terms.',
 	comment:
-		'Legal notice in the updated policies modal when the Terms of service changed. productName is the Fluxer product name.',
+		'Legal notice in the updated policies modal when the Terms of service changed. productName is the XUSCORD product name.',
 });
 
 type UpdateKind = 'terms' | 'privacy' | 'both';

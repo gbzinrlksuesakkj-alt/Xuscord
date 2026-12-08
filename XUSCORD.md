@@ -24,6 +24,17 @@ XUSCORD is a derivative work of [Fluxer](https://github.com/fluxerapp/fluxer)
   (Electron) icons and `appId`, docs site, Linux packaging, Android client
   (separate upstream repo `fluxerapp/flutter_client`), badges, API avatar defaults.
 
+## Phase 2
+
+- The word "Fluxer" in app UI strings and in all translation catalogs
+  (`fluxer_app/src`) is now "XUSCORD". Kept on purpose: "Fluxer Platform AB"
+  (copyright holder), "Fluxer Labs" (upstream community), and the font family
+  names "Fluxer Sans/Symbols/Math/Fallback/Mono".
+- Desktop: display names, installer product names, window/tray/app icons.
+  Kept for now: bundle/app IDs (`app.fluxer*`), the `fluxer://` protocol,
+  package names and macOS compiled icons (`AppIcon.icns`, `Assets.car`),
+  because changing them touches signing, auto-update and deep links.
+
 ## Not verified
 
 The build tooling (pnpm, Rust) could not be run in the environment where these

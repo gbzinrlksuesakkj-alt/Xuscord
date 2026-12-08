@@ -48,7 +48,7 @@ interface BarrierBaseProps {
 
 const SYSTEM_ANNOUNCEMENTS_FROM_STAFF_DESCRIPTOR = msg({
 	message: "System announcements from {productName} staff. You can't reply here.",
-	comment: 'Read-only system DM barrier message. productName is the Fluxer product name.',
+	comment: 'Read-only system DM barrier message. productName is the XUSCORD product name.',
 });
 export const BarrierBase = observer(({message, action, icon, channel}: BarrierBaseProps) => {
 	const hasAction = Boolean(action);

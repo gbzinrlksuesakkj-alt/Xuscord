@@ -40,7 +40,7 @@ const NAME_TOO_LONG_DESCRIPTOR = msg({
 const NAME_REJECTED_DESCRIPTOR = msg({
 	message: "We can't print this name on a certificate. Please choose another one.",
 	comment:
-		'Error under the certificate name fields when the server turned a name down, for example because it looks like it comes from Fluxer or another brand, or because it has characters such as emoji that the certificate cannot print. Never say which rule matched.',
+		'Error under the certificate name fields when the server turned a name down, for example because it looks like it comes from XUSCORD or another brand, or because it has characters such as emoji that the certificate cannot print. Never say which rule matched.',
 });
 export const OperatorPassCertificateNamesField = observer(function OperatorPassCertificateNamesField({
 	id,

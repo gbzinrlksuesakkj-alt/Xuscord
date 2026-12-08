@@ -28,7 +28,7 @@ const FILTER_BY_ROLES_DESCRIPTOR = msg({
 });
 const JOINED_PRODUCT_DESCRIPTOR = msg({
 	message: 'Joined {productName}',
-	comment: 'Community members table column header for the date the account joined Fluxer.',
+	comment: 'Community members table column header for the date the account joined XUSCORD.',
 });
 
 export interface MembersTableHeaderRowProps {

@@ -20,7 +20,7 @@ const PER_WINDOW_AUDIO_ISN_T_AVAILABLE_ON_THIS_DESCRIPTOR = msg({
 const WINDOWS_DESKTOP_AUDIO_UNSUPPORTED_TITLE_DESCRIPTOR = msg({
 	message: "Desktop audio isn't available right now on Windows.",
 	comment:
-		'Inline notice on Windows when desktop/system audio capture is not supported because Fluxer cannot exclude call audio.',
+		'Inline notice on Windows when desktop/system audio capture is not supported because XUSCORD cannot exclude call audio.',
 });
 
 const PER_WINDOW_AUDIO_ISN_T_AVAILABLE_ON_THIS_2_DESCRIPTOR = msg({
@@ -31,7 +31,7 @@ const PER_WINDOW_AUDIO_ISN_T_AVAILABLE_ON_THIS_2_DESCRIPTOR = msg({
 const MACOS_DESKTOP_AUDIO_UNSUPPORTED_TITLE_DESCRIPTOR = msg({
 	message: "Desktop audio isn't available right now on macOS.",
 	comment:
-		'Inline notice on macOS when desktop/system audio capture is not supported because Fluxer cannot exclude call audio.',
+		'Inline notice on macOS when desktop/system audio capture is not supported because XUSCORD cannot exclude call audio.',
 });
 
 const LINUX_APP_AUDIO_UNSUPPORTED_TITLE_DESCRIPTOR = msg({

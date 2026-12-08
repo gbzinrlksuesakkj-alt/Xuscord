@@ -17,9 +17,9 @@ import {useLingui} from '@lingui/react/macro';
 import {observer} from 'mobx-react-lite';
 
 const MOBILE_APP_MESSAGE_DESCRIPTOR = msg({
-	message: 'You can get the Fluxer app for iPhone, iPad and Android on the {appStore} and {googlePlay}.',
+	message: 'You can get the XUSCORD app for iPhone, iPad and Android on the {appStore} and {googlePlay}.',
 	comment:
-		'Nagbar body shown on every device, telling people that the Fluxer app for phones and tablets can be installed from the App Store and Google Play. Two buttons with the store names follow it. {appStore} is the store brand name App Store and {googlePlay} is the store brand name Google Play, both must stay as is. Keep Fluxer, iPhone, iPad and Android untranslated. Keep the tone calm and plain.',
+		'Nagbar body shown on every device, telling people that the XUSCORD app for phones and tablets can be installed from the App Store and Google Play. Two buttons with the store names follow it. {appStore} is the store brand name App Store and {googlePlay} is the store brand name Google Play, both must stay as is. Keep XUSCORD, iPhone, iPad and Android untranslated. Keep the tone calm and plain.',
 });
 
 export const MobileAppNagbar = observer(({isMobile}: {isMobile: boolean}) => {

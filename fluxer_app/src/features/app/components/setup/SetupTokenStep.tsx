@@ -34,7 +34,7 @@ const SETUP_TOKEN_BODY_DESCRIPTOR = msg({
 });
 const SETUP_TOKEN_HELP_DESCRIPTOR = msg({
 	message:
-		'If you installed Fluxer with rexctl, it printed the token when it finished. Run this on your server to show it again.',
+		'If you installed XUSCORD with rexctl, it printed the token when it finished. Run this on your server to show it again.',
 	comment:
 		'Help on the setup token screen, followed by a terminal command. rexctl is a name that must not be translated.',
 });
@@ -54,15 +54,15 @@ const SETUP_TOKEN_KUBERNETES_DESCRIPTOR = msg({
 		'Help on the setup token screen of an instance installed with the Helm chart, followed by a terminal command. kubectl is a name that must not be translated.',
 });
 const SETUP_TOKEN_CONTAINER_DESCRIPTOR = msg({
-	message: 'Run this in the Fluxer container to show the token.',
+	message: 'Run this in the XUSCORD container to show the token.',
 	comment:
 		'Help on the setup token screen of an instance in a container whose tool the app does not know, followed by a terminal command.',
 });
 const SETUP_TOKEN_LOST_DESCRIPTOR = msg({
 	message:
-		'If you run Fluxer without rexctl, set FLUXER_SETUP_TOKEN to a value of at least 32 characters that you choose, restart Fluxer, and enter that value here.',
+		'If you run XUSCORD without rexctl, set FLUXER_SETUP_TOKEN to a value of at least 32 characters that you choose, restart XUSCORD, and enter that value here.',
 	comment:
-		'Help on the setup token screen for someone who installed Fluxer without rexctl. FLUXER_SETUP_TOKEN and rexctl must not be translated.',
+		'Help on the setup token screen for someone who installed XUSCORD without rexctl. FLUXER_SETUP_TOKEN and rexctl must not be translated.',
 });
 const SETUP_TOKEN_LABEL_DESCRIPTOR = msg({
 	message: 'Setup token',

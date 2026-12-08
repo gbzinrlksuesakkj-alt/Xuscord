@@ -17,18 +17,18 @@ export const INVITE_NOT_FOUND_DESCRIPTION_DESCRIPTOR = msg({
 export const RAID_INVITES_PAUSED_DESCRIPTOR = msg({
 	message: '{productName} detected a potential raid in this community, so invites are paused.',
 	comment:
-		'Invite page notice shown when automated raid protection pauses invites. productName is the Fluxer product name.',
+		'Invite page notice shown when automated raid protection pauses invites. productName is the XUSCORD product name.',
 });
 export const RAID_INVITES_PAUSED_SHORT_DESCRIPTOR = msg({
 	message:
 		'{productName} detected a potential raid in this community. Invites are paused, so new users cannot join right now.',
 	comment:
-		'Invite modal notice shown when automated raid protection pauses invites. productName is the Fluxer product name.',
+		'Invite modal notice shown when automated raid protection pauses invites. productName is the XUSCORD product name.',
 });
 export const INVITES_PAUSED_BECAUSE_RAID_DESCRIPTOR = msg({
 	message: "Invites are paused because {productName} detected a potential raid. New users can't join right now.",
 	comment:
-		'Invite settings notice shown when automated raid protection pauses invites. productName is the Fluxer product name.',
+		'Invite settings notice shown when automated raid protection pauses invites. productName is the XUSCORD product name.',
 });
 export const INVITES_PAUSED_DESCRIPTOR = msg({
 	message: 'This community has paused invites.',

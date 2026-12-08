@@ -13,8 +13,8 @@ msgstr ""
 
 #. Problem shown in the quick CSS editor on var() of a CSS variable that does not exist. {name} is the variable name without its leading dashes.
 #: src/features/theme_settings/editor/CssLint.ts
-msgid "--{name} isn't a Fluxer variable and isn't set anywhere in your CSS."
-msgstr "--{name} не з’яўляецца зменнай Fluxer і нідзе не зададзена ў вашым CSS."
+msgid "--{name} isn't a XUSCORD variable and isn't set anywhere in your CSS."
+msgstr "--{name} не з’яўляецца зменнай XUSCORD і нідзе не зададзена ў вашым CSS."
 
 #. Description text in the messages tab.
 #: src/features/user/components/modals/tabs/appearance_tab/MessagesTab.tsx
@@ -988,7 +988,7 @@ msgstr "{appCount, plural, one {# праграма выбрана для адк�
 msgid "{appCount, plural, one {This will revoke access for # selected application. It will no longer be able to access your account.} other {This will revoke access for # selected applications. They will no longer be able to access your account.}}"
 msgstr "{appCount, plural, one {Доступ будзе адкліканы для # выбранай праграмы. Яна больш не зможа атрымліваць доступ да вашага ўліковага запісу.} few {Доступ будзе адкліканы для # выбраных праграм. Яны больш не змогуць атрымліваць доступ да вашага ўліковага запісу.} many {Доступ будзе адкліканы для # выбраных праграм. Яны больш не змогуць атрымліваць доступ да вашага ўліковага запісу.} other {Доступ будзе адкліканы для # выбранай праграмы. Яны больш не змогуць атрымліваць доступ да вашага ўліковага запісу.}}"
 
-#. Tooltip on the desktop tray or menu bar icon while there are unread messages. {appName} is the desktop app name (typically Fluxer). {description} is the unread summary, such as "Unread messages: 3". Change the separator only if your language needs it.
+#. Tooltip on the desktop tray or menu bar icon while there are unread messages. {appName} is the desktop app name (typically XUSCORD). {description} is the unread summary, such as "Unread messages: 3". Change the separator only if your language needs it.
 #: src/features/platform/utils/DesktopLocaleBridge.ts
 msgid "{appName} - {description}"
 msgstr "{appName} — {description}"
@@ -998,22 +998,22 @@ msgstr "{appName} — {description}"
 msgid "{appName} {version} is available."
 msgstr "Даступна {appName} {version}."
 
-#. Title of the desktop window that holds the popped out Quick CSS editor. {appName} is the desktop app name (typically Fluxer). Use the same term for Quick CSS as in Settings > Themes.
+#. Title of the desktop window that holds the popped out Quick CSS editor. {appName} is the desktop app name (typically XUSCORD). Use the same term for Quick CSS as in Settings > Themes.
 #: src/features/platform/utils/DesktopLocaleBridge.ts
 msgid "{appName} | Quick CSS"
 msgstr "{appName} | Хуткі CSS"
 
-#. Body of the native dialog shown when the desktop app has repeatedly failed to load. {appName} is the desktop app name (typically Fluxer). The app keeps retrying on its own while the dialog is open.
+#. Body of the native dialog shown when the desktop app has repeatedly failed to load. {appName} is the desktop app name (typically XUSCORD). The app keeps retrying on its own while the dialog is open.
 #: src/features/platform/utils/DesktopLocaleBridge.ts
 msgid "{appName} can't connect to its servers. It will keep trying in the background."
 msgstr "{appName} не можа падключыцца да сваіх сервераў. Спробы працягнуцца ў фоне."
 
-#. Title of the native error dialog shown when the desktop app cannot open the local data store it used before. {appName} is the desktop app name (typically Fluxer).
+#. Title of the native error dialog shown when the desktop app cannot open the local data store it used before. {appName} is the desktop app name (typically XUSCORD).
 #: src/features/platform/utils/DesktopLocaleBridge.ts
 msgid "{appName} cannot open its local data"
 msgstr "{appName} не можа адкрыць свае лакальныя даныя"
 
-#. Main message of the native error dialog shown when the desktop app cannot open its local data store. {appName} is the desktop app name (typically Fluxer).
+#. Main message of the native error dialog shown when the desktop app cannot open its local data store. {appName} is the desktop app name (typically XUSCORD).
 #: src/features/platform/utils/DesktopLocaleBridge.ts
 msgid "{appName} cannot open the local data it saved on this computer."
 msgstr "{appName} не можа адкрыць лакальныя даныя, захаваныя на гэтым камп’ютары."
@@ -1038,12 +1038,12 @@ msgstr "Праграме {appName} не ўдалося праверыць абн
 msgid "{appName} couldn't finish updating."
 msgstr "Праграме {appName} не ўдалося завяршыць абнаўленне."
 
-#. Explanation in the desktop update window when the update server cannot be reached and the app cannot open without an update. {appName} is the desktop app name (typically Fluxer).
+#. Explanation in the desktop update window when the update server cannot be reached and the app cannot open without an update. {appName} is the desktop app name (typically XUSCORD).
 #: src/features/platform/utils/DesktopLocaleBridge.ts
 msgid "{appName} couldn't reach its update server to download app files. Check your internet connection, proxy or firewall. {appName} keeps retrying."
 msgstr "{appName} не можа звязацца з серверам абнаўленняў, каб спампаваць файлы праграмы. Праверце злучэнне з сецівам, проксі-сервер або міжсеткавы экран. {appName} працягвае спрабаваць."
 
-#. Title of the native error dialog shown when the desktop app cannot boot. {appName} is the desktop app name (typically Fluxer).
+#. Title of the native error dialog shown when the desktop app cannot boot. {appName} is the desktop app name (typically XUSCORD).
 #: src/features/platform/utils/DesktopLocaleBridge.ts
 msgid "{appName} failed to start"
 msgstr "Не ўдалося запусціць {appName}"
@@ -1053,7 +1053,7 @@ msgstr "Не ўдалося запусціць {appName}"
 msgid "{appName} is up to date."
 msgstr "У вас апошняя версія {appName}."
 
-#. Title of the small desktop window that checks for and installs updates before the app opens. {appName} is the desktop app name (typically Fluxer).
+#. Title of the small desktop window that checks for and installs updates before the app opens. {appName} is the desktop app name (typically XUSCORD).
 #: src/features/platform/utils/DesktopLocaleBridge.ts
 msgid "{appName} Updater"
 msgstr "Інструмент абнаўлення {appName}"
@@ -1168,7 +1168,7 @@ msgstr "{clientName} будзе выкарыстоўваць гэты ўліко
 msgid "{communityName} · {accountName}"
 msgstr "{communityName} · {accountName}"
 
-#. Guild nagbar body shown for staff-only communities. {communityName} is the community name and {productName} is Fluxer.
+#. Guild nagbar body shown for staff-only communities. {communityName} is the community name and {productName} is XUSCORD.
 #: src/features/app/components/layout/GuildLayout.tsx
 msgid "{communityName} is currently only accessible to {productName} staff members"
 msgstr "Суполка {communityName} цяпер даступная толькі супрацоўнікам {productName}"
@@ -1669,7 +1669,7 @@ msgstr "{defaultDeviceLabel} ({endpointLabel})"
 msgid "{desktopChannel} Desktop {desktopVersion}"
 msgstr "{desktopChannel} для камп’ютара {desktopVersion}"
 
-#. Sidebar Fluxer-home button tooltip showing how many incoming friend requests are pending. Count is interpolated.
+#. Sidebar XUSCORD-home button tooltip showing how many incoming friend requests are pending. Count is interpolated.
 #: src/features/app/components/layout/sidebar_nav/FluxerButton.tsx
 msgid "{displayedIncomingFriendRequestCount, plural, one {# friend request} other {# friend requests}}"
 msgstr "{displayedIncomingFriendRequestCount, plural, one {# запыт у сябры} few {# запыты ў сябры} many {# запытаў у сябры} other {# запыту ў сябры}}"
@@ -1691,8 +1691,8 @@ msgstr "Запыт у сябры ад {displayName}"
 
 #. Instance selector error shown when the instance speaks a protocol generation this client does not know. Domain is interpolated.
 #: src/features/auth/flow/instance_selector/InstanceDiscoveryFailure.ts
-msgid "{domain} runs a newer version of Fluxer than this app. Update Fluxer, then try again."
-msgstr "На {domain} працуе навейшая версія Fluxer, чым у гэтай праграме. Абнавіце Fluxer і паспрабуйце яшчэ раз."
+msgid "{domain} runs a newer version of XUSCORD than this app. Update XUSCORD, then try again."
+msgstr "На {domain} працуе навейшая версія XUSCORD, чым у гэтай праграме. Абнавіце XUSCORD і паспрабуйце яшчэ раз."
 
 #. Profile timezone difference text. duration is a localized hours/minutes phrase for how far ahead the target user's local time is.
 #: src/features/user/components/popouts/UserProfileShared.tsx
@@ -2243,7 +2243,7 @@ msgstr "Даступна {productName} {version}. Абнавіце праз св
 msgid "{productName} {version} is available. Update it with your package manager, or download the new version."
 msgstr "Даступна {productName} {version}. Абнавіце праз менеджар пакетаў або спампуйце новую версію."
 
-#. Accessible label for the Fluxer application icon.
+#. Accessible label for the XUSCORD application icon.
 #: src/features/ui/components/icons/FluxerIconMark.tsx
 msgid "{productName} application icon"
 msgstr "Значок праграмы {productName}"
@@ -2313,12 +2313,12 @@ msgstr "{productName} не можа запусціць бяспечны ізал
 msgid "{productName} could not connect to the update service. Check your connection and try again."
 msgstr "Праграме {productName} не ўдалося падключыцца да службы абнаўленняў. Праверце злучэнне і паспрабуйце яшчэ раз."
 
-#. Invite page notice shown when automated raid protection pauses invites. productName is the Fluxer product name.
+#. Invite page notice shown when automated raid protection pauses invites. productName is the XUSCORD product name.
 #: src/features/invite/utils/InviteMessageDescriptors.ts
 msgid "{productName} detected a potential raid in this community, so invites are paused."
 msgstr "{productName} выявіў магчымы рэйд у гэтай суполцы, таму запрашэнні прыпынены."
 
-#. Invite modal notice shown when automated raid protection pauses invites. productName is the Fluxer product name.
+#. Invite modal notice shown when automated raid protection pauses invites. productName is the XUSCORD product name.
 #: src/features/invite/utils/InviteMessageDescriptors.ts
 msgid "{productName} detected a potential raid in this community. Invites are paused, so new users cannot join right now."
 msgstr "{productName} выявіў магчымы рэйд у гэтай суполцы. Запрашэнні прыпынены, таму новыя карыстальнікі цяпер не могуць далучыцца."
@@ -2372,22 +2372,22 @@ msgstr "{productName} цяпер знаходзіцца на {host}. Устал�
 msgid "{productName} member since"
 msgstr "У {productName} з"
 
-#. Body of the camera-permission-denied modal on web. {productName} is Fluxer.
+#. Body of the camera-permission-denied modal on web. {productName} is XUSCORD.
 #: src/features/permissions/system/components/MediaPermissionBlockedModal.tsx
 msgid "{productName} needs access to your camera to enable video chat. Grant camera permission in your browser settings and try again."
 msgstr "Праграме {productName} патрэбны доступ да камеры для відэачата. Дайце дазвол на камеру ў наладах браўзера і паспрабуйце яшчэ раз."
 
-#. Body of the camera-permission-denied modal on Windows and Linux. {productName} is Fluxer.
+#. Body of the camera-permission-denied modal on Windows and Linux. {productName} is XUSCORD.
 #: src/features/permissions/system/components/MediaPermissionBlockedModal.tsx
 msgid "{productName} needs access to your camera. Allow camera access in your operating system privacy settings and restart the app."
 msgstr "Праграме {productName} патрэбны доступ да камеры. Дазвольце доступ да камеры ў наладах прыватнасці аперацыйнай сістэмы і перазапусціце праграму."
 
-#. Body of the microphone-permission-denied modal on web. {productName} is Fluxer.
+#. Body of the microphone-permission-denied modal on web. {productName} is XUSCORD.
 #: src/features/permissions/system/components/MediaPermissionBlockedModal.tsx
 msgid "{productName} needs access to your microphone to enable voice chat. Grant microphone permission in your browser settings and try again."
 msgstr "Праграме {productName} патрэбны доступ да мікрафона для галасавога чата. Дайце дазвол на мікрафон у наладах браўзера і паспрабуйце яшчэ раз."
 
-#. Body of the microphone-permission-denied modal on Windows and Linux. {productName} is Fluxer.
+#. Body of the microphone-permission-denied modal on Windows and Linux. {productName} is XUSCORD.
 #: src/features/permissions/system/components/MediaPermissionBlockedModal.tsx
 msgid "{productName} needs access to your microphone. Allow microphone access in your operating system privacy settings and restart the app."
 msgstr "Праграме {productName} патрэбны доступ да мікрафона. Дазвольце доступ да мікрафона ў наладах прыватнасці аперацыйнай сістэмы і перазапусціце праграму."
@@ -2402,7 +2402,7 @@ msgstr "Каб паказаць спіс вашых прылад, праграм
 msgid "{productName} needs microphone access to list your devices."
 msgstr "Каб паказаць спіс вашых прылад, праграме {productName} патрэбны доступ да мікрафона."
 
-#. Body of the screen-permission-denied modal on non-mac desktop platforms. {productName} is Fluxer.
+#. Body of the screen-permission-denied modal on non-mac desktop platforms. {productName} is XUSCORD.
 #: src/features/permissions/system/components/MediaPermissionBlockedModal.tsx
 msgid "{productName} needs screen recording access. Allow screen recording in your operating system privacy settings and restart the app."
 msgstr "Праграме {productName} патрэбны доступ да запісу экрана. Дазвольце запіс экрана ў наладах прыватнасці аперацыйнай сістэмы і перазапусціце праграму."
@@ -2427,12 +2427,12 @@ msgstr "{productName} зарэгістраваў свае спалучэнні �
 msgid "{productName} reloads to finish updating."
 msgstr "{productName} перазагрузіцца, каб завяршыць абнаўленне."
 
-#. Nagbar shown after the app restarts while the user was connected to a community voice channel. {productName} is Fluxer, {channelName} is the voice channel name, and {communityName} is the community name.
+#. Nagbar shown after the app restarts while the user was connected to a community voice channel. {productName} is XUSCORD, {channelName} is the voice channel name, and {communityName} is the community name.
 #: src/features/app/components/layout/app_layout/nagbars/VoiceSessionRestoreNagbar.tsx
 msgid "{productName} restarted while you were connected to the {channelName} channel in the {communityName} community."
 msgstr "{productName} перазапусціўся, пакуль вы былі падключаны да канала {channelName} у суполцы {communityName}."
 
-#. Nagbar shown after the app restarts while the user can reconnect to an active DM or group DM call. {productName} is Fluxer and {directCallName} is the DM or group DM display name.
+#. Nagbar shown after the app restarts while the user can reconnect to an active DM or group DM call. {productName} is XUSCORD and {directCallName} is the DM or group DM display name.
 #: src/features/app/components/layout/app_layout/nagbars/VoiceSessionRestoreNagbar.tsx
 msgid "{productName} restarted while you were connected to the call in {directCallName}."
 msgstr "{productName} перазапусціўся, пакуль вы былі падключаны да званка ў {directCallName}."
@@ -2898,7 +2898,7 @@ msgstr "<0/> змяняе назву канала на {nameComponent}."
 msgid "<0/> changed the channel name."
 msgstr "<0/> змяняе назву канала."
 
-#. System message shown in a channel after someone makes it follow an announcement channel. The source is the follower webhook name, usually the source community and channel, for example 'Fluxer News #announcements'.
+#. System message shown in a channel after someone makes it follow an announcement channel. The source is the follower webhook name, usually the source community and channel, for example 'XUSCORD News #announcements'.
 #: src/features/channel/components/ChannelFollowAddMessage.tsx
 msgid "<0/> followed {sourceComponent} into this channel. Messages published there will appear here."
 msgstr "<0/> падпісвае гэты канал на {sourceComponent}. Паведамленні, апублікаваныя там, будуць з’яўляцца тут."
@@ -3211,7 +3211,7 @@ msgstr "канал"
 msgid "A community that is either invite-only or unavailable."
 msgstr "Суполка, у якую можна трапіць толькі па запрашэнні або якая недаступная."
 
-#. Description of a custom emoji in the emoji info card when the viewer can use it outside the community. productName is the Fluxer product name.
+#. Description of a custom emoji in the emoji info card when the viewer can use it outside the community. productName is the XUSCORD product name.
 #: src/features/expressions/components/ExpressionInfoCard.tsx
 msgid "A custom emoji from this community. You can use it anywhere on {productName}."
 msgstr "Уласнае эмодзі гэтай суполкі. Яго можна выкарыстоўваць усюды ў {productName}."
@@ -3221,7 +3221,7 @@ msgstr "Уласнае эмодзі гэтай суполкі. Яго можна
 msgid "A custom emoji from this community. You can use it in this community."
 msgstr "Уласнае эмодзі гэтай суполкі. Яго можна выкарыстоўваць у гэтай суполцы."
 
-#. Description of a custom sticker in the sticker info card when the viewer can use it outside the community. productName is the Fluxer product name.
+#. Description of a custom sticker in the sticker info card when the viewer can use it outside the community. productName is the XUSCORD product name.
 #: src/features/expressions/components/ExpressionInfoCard.tsx
 msgid "A custom sticker from this community. You can use it anywhere on {productName}."
 msgstr "Уласны стыкер гэтай суполкі. Яго можна выкарыстоўваць усюды ў {productName}."
@@ -3236,7 +3236,7 @@ msgstr "Уласны стыкер гэтай суполкі. Яго можна �
 msgid "a date or date range"
 msgstr "дата або дыяпазон дат"
 
-#. Description of a built-in unicode emoji in the emoji info card. productName is the Fluxer product name.
+#. Description of a built-in unicode emoji in the emoji info card. productName is the XUSCORD product name.
 #: src/features/expressions/components/ExpressionInfoCard.tsx
 msgid "A default emoji. You can use it anywhere on {productName}."
 msgstr "Стандартнае эмодзі. Яго можна выкарыстоўваць усюды ў {productName}."
@@ -3321,7 +3321,7 @@ msgstr "Мадэратар хутка пачне эфір."
 msgid "A new desktop version is available. Download the installer, then run it to update {productName}."
 msgstr "Даступна новая версія для камп’ютара. Спампуйце праграму ўсталявання і запусціце яе, каб абнавіць {productName}."
 
-#. Status line in the desktop update window when this version of the desktop app is too old to continue. A Download update button is shown below. {appName} is the desktop app name (typically Fluxer).
+#. Status line in the desktop update window when this version of the desktop app is too old to continue. A Download update button is shown below. {appName} is the desktop app name (typically XUSCORD).
 #: src/features/platform/utils/DesktopLocaleBridge.ts
 msgid "A new version of {appName} is required"
 msgstr "Патрэбна новая версія {appName}"
@@ -3405,7 +3405,7 @@ msgstr "A11y"
 msgid "About"
 msgstr "Пра сябе"
 
-#. Desktop app menu item. Opens the About panel. {appName} is the desktop app name (typically Fluxer).
+#. Desktop app menu item. Opens the About panel. {appName} is the desktop app name (typically XUSCORD).
 #: src/features/platform/utils/DesktopLocaleBridge.ts
 msgid "About {appName}"
 msgstr "Пра {appName}"
@@ -4243,7 +4243,7 @@ msgstr "Дадаць лакальныя файлы"
 msgid "Add members or roles"
 msgstr "Дадаць удзельнікаў або ролі"
 
-#. Switch in the Operators' wall settings, off by default. When on, the name on the Operators' wall goes into The Operators list for the year, which Fluxer publishes once a year. Operators are the people who have an Operator Pass, keep the word Operators in English.
+#. Switch in the Operators' wall settings, off by default. When on, the name on the Operators' wall goes into The Operators list for the year, which XUSCORD publishes once a year. Operators are the people who have an Operator Pass, keep the word Operators in English.
 #: src/features/user/components/modals/tabs/operator_pass_tab/OperatorPassWallSettings.tsx
 msgid "Add my name to the yearly Operators list"
 msgstr "Дадаць маё імя ў штогадовы спіс аператараў"
@@ -4768,7 +4768,7 @@ msgstr "Дазвольце {PRODUCT_NAME} доступ да мікрафона. 
 msgid "Allow {productName} under Screen Recording in System Settings. If it is already allowed, relaunch {productName2} so macOS applies it."
 msgstr "Дазвольце {productName} у раздзеле «Запіс экрана» сістэмных налад. Калі дазвол ужо ёсць, перазапусціце {productName2}, каб macOS яго ўжыла."
 
-#. Switch in the sensitive content settings. Turns on 18+ communities and channels and the "Show" sensitive media option in the Fluxer app for iPhone and iPad.
+#. Switch in the sensitive content settings. Turns on 18+ communities and channels and the "Show" sensitive media option in the XUSCORD app for iPhone and iPad.
 #: src/features/user/components/modals/tabs/privacy_safety_tab/SensitiveContentTab.tsx
 msgid "Allow 18+ content on iPhone and iPad"
 msgstr "Дазволіць змесціва 18+ на iPhone і iPad"
@@ -5040,7 +5040,7 @@ msgstr "Ужо наладжана"
 msgid "Also change the communities below to match"
 msgstr "Таксама змяніць суполкі ніжэй, каб яны супадалі"
 
-#. Toggle-switch label in the moderator delete-message confirmation dialog. When enabled, confirming opens the report flow for the message, and the message is deleted when that flow ends. {productName} is the product name (e.g., Fluxer).
+#. Toggle-switch label in the moderator delete-message confirmation dialog. When enabled, confirming opens the report flow for the message, and the message is deleted when that flow ends. {productName} is the product name (e.g., XUSCORD).
 #: src/features/messaging/commands/MessageCommands.tsx
 msgid "Also report this message to the {productName} Safety Team"
 msgstr "Таксама паскардзіцца на гэта паведамленне камандзе бяспекі {productName}"
@@ -6279,7 +6279,7 @@ msgstr "Падказка аўтадапаўнення: {label}, {selectedOptionP
 
 #. Channel overview settings tab label, control, or validation message (name, topic, slowmode, voice region, mature content gate).
 #. Settings search synonym. Used to match this term when the user types it in the settings search bar. Default option of the screen share bitrate select in the video tab.
-#. Voice region option label in the voice settings menu meaning let Fluxer pick the best region automatically.
+#. Voice region option label in the voice settings menu meaning let XUSCORD pick the best region automatically.
 #: src/features/channel/components/modals/channel_tabs/channel_overview_tab/RtcRegionSelect.tsx
 #: src/features/user/utils/UserMessageDescriptors.ts
 #: src/features/voice/components/VoiceSettingsMenus.tsx
@@ -7261,12 +7261,12 @@ msgstr "Браўзер: спыніць"
 msgid "Browser time format"
 msgstr "Фармат часу браўзера"
 
-#. Empty-state explanation in the screen-share picker apps tab on web. {productName} is Fluxer.
+#. Empty-state explanation in the screen-share picker apps tab on web. {productName} is XUSCORD.
 #: src/features/voice/components/modals/screen_share_picker_modal/useNativePickerCopy.ts
 msgid "Browsers do not let {productName} list app windows ahead of time. Press \"Open browser picker\", then choose the tab or window there."
 msgstr "Браўзеры не дазваляюць {productName} загадзя паказваць спіс вокнаў праграм. Націсніце «Адкрыць выбар браўзера», а потым выберыце там укладку або акно."
 
-#. Empty-state explanation in the screen-share picker displays tab on web. {productName} is Fluxer.
+#. Empty-state explanation in the screen-share picker displays tab on web. {productName} is XUSCORD.
 #: src/features/voice/components/modals/screen_share_picker_modal/useNativePickerCopy.ts
 msgid "Browsers do not let {productName} list displays ahead of time. Press \"Open browser picker\", then choose the screen there."
 msgstr "Браўзеры не дазваляюць {productName} загадзя паказваць спіс экранаў. Націсніце «Адкрыць выбар браўзера», а потым выберыце там экран."
@@ -7356,8 +7356,8 @@ msgstr "Кнопкі"
 
 #. Help text under the theme color picker in the setup wizard branding step.
 #: src/features/app/components/setup/SetupBrandingFields.tsx
-msgid "Buttons and highlights across the app use this color, and phone browsers use it for their toolbar. Reset it to keep Fluxer's indigo."
-msgstr "Гэты колер выкарыстоўваюць кнопкі і вылучэнні ва ўсёй праграме, а мабільныя браўзеры — для сваёй панэлі інструментаў. Скіньце яго, каб пакінуць індыга Fluxer."
+msgid "Buttons and highlights across the app use this color, and phone browsers use it for their toolbar. Reset it to keep XUSCORD's indigo."
+msgstr "Гэты колер выкарыстоўваюць кнопкі і вылучэнні ва ўсёй праграме, а мабільныя браўзеры — для сваёй панэлі інструментаў. Скіньце яго, каб пакінуць індыга XUSCORD."
 
 #: src/features/user/components/modals/tabs/component_gallery_tab/ComponentGalleryTabButtonsTab.tsx
 msgid "Buttons can trigger context menus on click by passing the onClick event directly to openContextMenu."
@@ -7440,7 +7440,7 @@ msgstr "Купляючы, вы згаджаецеся з нашымі <0>ўмо�
 msgid "By purchasing, you agreed to our <0>terms of service</0>. Our <1>privacy policy</1> explains how we handle your data."
 msgstr "Купіўшы, вы згаджаецеся з нашымі <0>ўмовамі выкарыстання</0>. У нашай <1>палітыцы прыватнасці</1> тлумачыцца, як мы абыходзімся з вашымі данымі."
 
-#. Legal notice in the updated policies modal when the Terms of service changed. productName is the Fluxer product name.
+#. Legal notice in the updated policies modal when the Terms of service changed. productName is the XUSCORD product name.
 #: src/features/auth/components/modals/TermsAcceptanceModal.tsx
 msgid "By using {productName}, you agree to the updated terms."
 msgstr "Карыстаючыся {productName}, вы згаджаецеся з абноўленымі ўмовамі."
@@ -7595,7 +7595,7 @@ msgstr "Налады камеры"
 msgid "Camera test"
 msgstr "Праверка камеры"
 
-#. Empty-state explanation in the screen-share picker devices tab on Linux/Wayland. {productName} is Fluxer.
+#. Empty-state explanation in the screen-share picker devices tab on Linux/Wayland. {productName} is XUSCORD.
 #: src/features/voice/components/modals/screen_share_picker_modal/useDeviceEmptyStateCopy.ts
 msgid "Cameras and virtual capture devices are selected here in {productName}, not in the Wayland system picker. If nothing appears here, check permissions or connect a device."
 msgstr "Камеры і віртуальныя прылады захопу выбіраюцца тут, у {productName}, а не ў сістэмным акне выбару Wayland. Калі тут нічога няма, праверце дазволы або падключыце прыладу."
@@ -7646,7 +7646,7 @@ msgstr "Не ўдаецца знайсці {path}. Выкарыстоўваец�
 msgid "Can't paste image here"
 msgstr "Сюды нельга ўставіць відарыс"
 
-#. Status line in the desktop update window when the update server cannot be reached. {appName} is the desktop app name (typically Fluxer).
+#. Status line in the desktop update window when the update server cannot be reached. {appName} is the desktop app name (typically XUSCORD).
 #: src/features/platform/utils/DesktopLocaleBridge.ts
 msgid "Can't reach the {appName} update server"
 msgstr "Не ўдаецца звязацца з серверам абнаўленняў {appName}"
@@ -7991,8 +7991,8 @@ msgstr "Змяніць эмодзі"
 
 #. Completion in the quick CSS editor that inserts a :root rule, where theme variables are set.
 #: src/features/theme_settings/editor/CssCompletions.ts
-msgid "Change Fluxer variables"
-msgstr "Змяніць зменныя Fluxer"
+msgid "Change XUSCORD variables"
+msgstr "Змяніць зменныя XUSCORD"
 
 #. Generic action label that opens the friend-nickname edit flow.
 #: src/features/i18n/utils/CommonMessageDescriptors.ts
@@ -9660,7 +9660,7 @@ msgstr "Блокі кода"
 msgid "Code expired"
 msgstr "Тэрмін дзеяння кода скончыўся"
 
-#. Label of the field in the browser where the user types the 12-character code shown in the desktop or mobile app. productName is the app name, such as Fluxer.
+#. Label of the field in the browser where the user types the 12-character code shown in the desktop or mobile app. productName is the app name, such as XUSCORD.
 #: src/features/auth/flow/HandoffApprovalFlow.tsx
 msgid "Code from the {productName} app"
 msgstr "Код з праграмы {productName}"
@@ -11509,15 +11509,15 @@ msgstr "Не ўдалося падключыцца да {domain}. Паспраб
 msgid "Couldn't connect to {names}"
 msgstr "Не ўдалося падключыцца: {names}"
 
-#. Instance selector error shown when no Fluxer instance answered at the address. Domain is interpolated.
+#. Instance selector error shown when no XUSCORD instance answered at the address. Domain is interpolated.
 #: src/features/auth/flow/instance_selector/InstanceDiscoveryFailure.ts
-msgid "Couldn't connect to a Fluxer instance at {domain}. Check the address and that the instance is online."
-msgstr "Не ўдалося падключыцца да экзэмпляра Fluxer па адрасе {domain}. Праверце адрас і тое, што экзэмпляр у сетцы."
+msgid "Couldn't connect to a XUSCORD instance at {domain}. Check the address and that the instance is online."
+msgstr "Не ўдалося падключыцца да экзэмпляра XUSCORD па адрасе {domain}. Праверце адрас і тое, што экзэмпляр у сетцы."
 
-#. Instance selector error shown when no Fluxer instance answered at an IP address or a name that only works on a local network, where the instance often uses a certificate it signed itself. The certificate comes over plain HTTP, so the fingerprint check guards against a swapped file. Domain and certificate URL are interpolated.
+#. Instance selector error shown when no XUSCORD instance answered at an IP address or a name that only works on a local network, where the instance often uses a certificate it signed itself. The certificate comes over plain HTTP, so the fingerprint check guards against a swapped file. Domain and certificate URL are interpolated.
 #: src/features/auth/flow/instance_selector/InstanceDiscoveryFailure.ts
-msgid "Couldn't connect to a Fluxer instance at {domain}. Check the address and that the instance is online. If the instance signs its own certificate, download it from {certificateUrl}, check that its SHA-256 fingerprint matches the one the instance's admin gives you, install it on this device, then try again."
-msgstr "Не ўдалося падключыцца да экзэмпляра Fluxer па адрасе {domain}. Праверце адрас і тое, што экзэмпляр у сетцы. Калі экзэмпляр выкарыстоўвае ўласнаручна падпісаны сертыфікат, спампуйце яго з {certificateUrl}, праверце, што яго адбітак SHA-256 супадае з тым, які дасць вам адміністратар экзэмпляра, усталюйце яго на гэтай прыладзе і паспрабуйце яшчэ раз."
+msgid "Couldn't connect to a XUSCORD instance at {domain}. Check the address and that the instance is online. If the instance signs its own certificate, download it from {certificateUrl}, check that its SHA-256 fingerprint matches the one the instance's admin gives you, install it on this device, then try again."
+msgstr "Не ўдалося падключыцца да экзэмпляра XUSCORD па адрасе {domain}. Праверце адрас і тое, што экзэмпляр у сетцы. Калі экзэмпляр выкарыстоўвае ўласнаручна падпісаны сертыфікат, спампуйце яго з {certificateUrl}, праверце, што яго адбітак SHA-256 супадае з тым, які дасць вам адміністратар экзэмпляра, усталюйце яго на гэтай прыладзе і паспрабуйце яшчэ раз."
 
 #. Toast shown when joining a voice channel fails because the connection timed out or the transport dropped.
 #: src/features/voice/engine/media_engine_facade/shared.ts
@@ -13799,12 +13799,12 @@ msgstr "Тэма праграмы для камп’ютара"
 msgid "Desktop audio isn't available right now on Linux."
 msgstr "Гук працоўнага стала цяпер недаступны ў Linux."
 
-#. Inline notice on macOS when desktop/system audio capture is not supported because Fluxer cannot exclude call audio.
+#. Inline notice on macOS when desktop/system audio capture is not supported because XUSCORD cannot exclude call audio.
 #: src/features/voice/components/modals/screen_share_picker_modal/PerWindowAudioNotice.tsx
 msgid "Desktop audio isn't available right now on macOS."
 msgstr "Гук працоўнага стала цяпер недаступны ў macOS."
 
-#. Inline notice on Windows when desktop/system audio capture is not supported because Fluxer cannot exclude call audio.
+#. Inline notice on Windows when desktop/system audio capture is not supported because XUSCORD cannot exclude call audio.
 #: src/features/voice/components/modals/screen_share_picker_modal/PerWindowAudioNotice.tsx
 msgid "Desktop audio isn't available right now on Windows."
 msgstr "Гук працоўнага стала цяпер недаступны ў Windows."
@@ -14702,7 +14702,7 @@ msgstr "Не паказваць індыкатары набору ў спісе 
 msgid "Don't suggest {deviceName} again"
 msgstr "Больш не прапаноўваць {deviceName}"
 
-#. Settings menu entry that opens the donation page on the website, where people can give money to support Fluxer.
+#. Settings menu entry that opens the donation page on the website, where people can give money to support XUSCORD.
 #: src/features/i18n/utils/CommonMessageDescriptors.ts
 msgid "Donate"
 msgstr "Ахвяраваць"
@@ -15068,10 +15068,10 @@ msgstr "Кожнае апублікаванае паведамленне мож�
 msgid "Each username belongs to one person. If a name is taken, people pick another one."
 msgstr "Кожнае імя карыстальніка належыць аднаму чалавеку. Калі імя занятае, выбіраюць іншае."
 
-#. Description under the switch that adds the Operators' wall name to the yearly Operators list. A Fluxer release is a published version of the app. Operators are the people who have an Operator Pass, keep the word Operators in English.
+#. Description under the switch that adds the Operators' wall name to the yearly Operators list. A XUSCORD release is a published version of the app. Operators are the people who have an Operator Pass, keep the word Operators in English.
 #: src/features/user/components/modals/tabs/operator_pass_tab/OperatorPassWallSettings.tsx
-msgid "Each yearly list of Operators that we publish goes into the notes of a Fluxer release and a file in its source code. Your wall name is only on it if you turn this on. If you ask us to remove it later, we take it out of future lists, the release notes and that file, but earlier versions of the source code and copies others made can't be recalled."
-msgstr "Кожны штогадовы спіс аператараў, які мы публікуем, трапляе ў нататкі да выпуску Fluxer і ў файл у яго зыходным кодзе. Ваша імя на сцяне трапіць у спіс, толькі калі вы гэта ўключыце. Калі пазней вы папросіце яго прыбраць, мы прыбяром яго з будучых спісаў, нататак да выпуску і гэтага файла, але ранейшыя версіі зыходнага кода і копіі, зробленыя іншымі, адклікаць нельга."
+msgid "Each yearly list of Operators that we publish goes into the notes of a XUSCORD release and a file in its source code. Your wall name is only on it if you turn this on. If you ask us to remove it later, we take it out of future lists, the release notes and that file, but earlier versions of the source code and copies others made can't be recalled."
+msgstr "Кожны штогадовы спіс аператараў, які мы публікуем, трапляе ў нататкі да выпуску XUSCORD і ў файл у яго зыходным кодзе. Ваша імя на сцяне трапіць у спіс, толькі калі вы гэта ўключыце. Калі пазней вы папросіце яго прыбраць, мы прыбяром яго з будучых спісаў, нататак да выпуску і гэтага файла, але ранейшыя версіі зыходнага кода і копіі, зробленыя іншымі, адклікаць нельга."
 
 #. Plutonium page comparison row label for early access.
 #: src/features/premium/components/plutonium_page/PlutoniumPageMessages.ts
@@ -16181,7 +16181,7 @@ msgstr "Увядзіце {digitCount}-значны код з праграмы-а
 msgid "Enter the code before continuing."
 msgstr "Перш чым працягнуць, увядзіце код."
 
-#. Title of the browser page where the user types the 12-character code the app shows under Signing in on another device. PRODUCT_NAME is the app name, such as Fluxer.
+#. Title of the browser page where the user types the 12-character code the app shows under Signing in on another device. PRODUCT_NAME is the app name, such as XUSCORD.
 #: src/features/auth/flow/HandoffApprovalFlow.tsx
 msgid "Enter the code from the {PRODUCT_NAME} app"
 msgstr "Увядзіце код з праграмы {PRODUCT_NAME}"
@@ -17540,68 +17540,68 @@ msgstr "Адчапіць"
 
 #. Description of the shared usernames option in the setup wizard. Keep the example alex#4821 as it is.
 #: src/features/app/components/setup/SetupIdentitySteps.tsx
-msgid "Fluxer adds a random number to each username, like alex#4821, so many people can use the same name."
-msgstr "Fluxer дадае да кожнага імя карыстальніка выпадковы лік, напрыклад alex#4821, каб адно імя маглі выкарыстоўваць многія людзі."
+msgid "XUSCORD adds a random number to each username, like alex#4821, so many people can use the same name."
+msgstr "XUSCORD дадае да кожнага імя карыстальніка выпадковы лік, напрыклад alex#4821, каб адно імя маглі выкарыстоўваць многія людзі."
 
 #. Problem shown in the quick CSS editor on a web address that the app is not allowed to load. Assets are files uploaded under "Assets".
 #: src/features/theme_settings/editor/CssLint.ts
-msgid "Fluxer blocked loading {url}. Upload it as an asset."
-msgstr "Fluxer заблакаваў загрузку {url}. Запампуйце гэта як рэсурс."
+msgid "XUSCORD blocked loading {url}. Upload it as an asset."
+msgstr "XUSCORD заблакаваў загрузку {url}. Запампуйце гэта як рэсурс."
 
 #. Problem shown in the quick CSS editor on an image address on a site the person has not trusted. Assets are files uploaded under "Assets". Trusting a site lets quick CSS and themes load images from it.
 #: src/features/theme_settings/editor/CssLint.ts
-msgid "Fluxer blocked loading {url}. Upload the file as an asset, or trust the site it's on."
-msgstr "Fluxer заблакаваў загрузку {url}. Запампуйце файл як рэсурс або дадайце сайт, на якім ён размешчаны, у давераныя."
+msgid "XUSCORD blocked loading {url}. Upload the file as an asset, or trust the site it's on."
+msgstr "XUSCORD заблакаваў загрузку {url}. Запампуйце файл як рэсурс або дадайце сайт, на якім ён размешчаны, у давераныя."
 
 #. Problem shown in the quick CSS editor on a reference to an uploaded theme asset that does not exist.
 #: src/features/theme_settings/editor/CssLint.ts
-msgid "Fluxer can't find the asset \"{name}\"."
-msgstr "Fluxer не можа знайсці рэсурс «{name}»."
+msgid "XUSCORD can't find the asset \"{name}\"."
+msgstr "XUSCORD не можа знайсці рэсурс «{name}»."
 
-#. Problem shown in the quick CSS editor on a reference to a file on the computer that Fluxer cannot read.
+#. Problem shown in the quick CSS editor on a reference to a file on the computer that XUSCORD cannot read.
 #: src/features/theme_settings/editor/CssLint.ts
-msgid "Fluxer can't find the file \"{path}\"."
-msgstr "Fluxer не можа знайсці файл «{path}»."
+msgid "XUSCORD can't find the file \"{path}\"."
+msgstr "XUSCORD не можа знайсці файл «{path}»."
 
 #. Shown for a watched theme folder in Settings > Themes when the folder was moved, deleted or disconnected.
 #: src/features/theme_settings/components/YourThemesSection.tsx
-msgid "Fluxer can't find this folder. It will load the themes again when the folder is back."
-msgstr "Fluxer не можа знайсці гэту папку. Тэмы зноў загрузяцца, калі папка вернецца."
+msgid "XUSCORD can't find this folder. It will load the themes again when the folder is back."
+msgstr "XUSCORD не можа знайсці гэту папку. Тэмы зноў загрузяцца, калі папка вернецца."
 
 #. Shown for a watched theme folder in Settings > Themes when the desktop app no longer has permission to read it.
 #: src/features/theme_settings/components/YourThemesSection.tsx
-msgid "Fluxer can't open this folder. Import it again to keep watching it."
-msgstr "Fluxer не можа адкрыць гэту папку. Імпартуйце яе яшчэ раз, каб працягваць сачыць за ёй."
+msgid "XUSCORD can't open this folder. Import it again to keep watching it."
+msgstr "XUSCORD не можа адкрыць гэту папку. Імпартуйце яе яшчэ раз, каб працягваць сачыць за ёй."
 
 #. Error toast in "Your themes" when the chosen theme folder cannot be opened.
 #: src/features/theme_settings/components/YourThemesSection.tsx
-msgid "Fluxer can't read this folder."
-msgstr "Fluxer не можа прачытаць гэту папку."
+msgid "XUSCORD can't read this folder."
+msgstr "XUSCORD не можа прачытаць гэту папку."
 
 #. Problem shown at the top of the quick CSS editor when the whole sheet was left out.
 #: src/features/theme_settings/editor/CssLint.ts
-msgid "Fluxer couldn't apply this CSS. Check it for a broken comment, string or bracket."
-msgstr "Fluxer не ўдалося ўжыць гэты CSS. Праверце, ці няма ў ім пашкоджанага каментарыя, радка або дужкі."
+msgid "XUSCORD couldn't apply this CSS. Check it for a broken comment, string or bracket."
+msgstr "XUSCORD не ўдалося ўжыць гэты CSS. Праверце, ці няма ў ім пашкоджанага каментарыя, радка або дужкі."
 
 #. Alert when the SMTP check fails and the mail server sent no reply. host is the mail server address.
 #: src/features/app/components/setup/SetupEmailSteps.tsx
-msgid "Fluxer couldn't connect to {host}."
-msgstr "Fluxer не ўдалося падключыцца да {host}."
+msgid "XUSCORD couldn't connect to {host}."
+msgstr "XUSCORD не ўдалося падключыцца да {host}."
 
 #. Alert when the SMTP check fails. host is the mail server address and error is its reply.
 #: src/features/app/components/setup/SetupEmailSteps.tsx
-msgid "Fluxer couldn't connect to {host}. The server said: \"{error}\""
-msgstr "Fluxer не ўдалося падключыцца да {host}. Сервер адказаў: «{error}»"
+msgid "XUSCORD couldn't connect to {host}. The server said: \"{error}\""
+msgstr "XUSCORD не ўдалося падключыцца да {host}. Сервер адказаў: «{error}»"
 
-#. Status shown in the desktop app when it stopped checking the browser sign-in because the instance could not be reached. instanceName is the server name, such as Fluxer. "Try again" is the label of the button below and must match its translation.
+#. Status shown in the desktop app when it stopped checking the browser sign-in because the instance could not be reached. instanceName is the server name, such as XUSCORD. "Try again" is the label of the button below and must match its translation.
 #: src/features/auth/flow/auth_login_core/AuthLoginBrowserStep.tsx
-msgid "Fluxer couldn't connect to {instanceName} to check whether your browser approved this sign-in. Check your connection, then select \"Try again\"."
-msgstr "Fluxer не ўдалося звязацца з {instanceName}, каб праверыць, ці ўхваліў браўзер гэты ўваход. Праверце злучэнне, а потым выберыце «Паспрабаваць яшчэ раз»."
+msgid "XUSCORD couldn't connect to {instanceName} to check whether your browser approved this sign-in. Check your connection, then select \"Try again\"."
+msgstr "XUSCORD не ўдалося звязацца з {instanceName}, каб праверыць, ці ўхваліў браўзер гэты ўваход. Праверце злучэнне, а потым выберыце «Паспрабаваць яшчэ раз»."
 
 #. Error shown in the desktop app when a passkey prompt starts but no security key is connected to the computer.
 #: src/features/auth/utils/PasskeyErrorMessages.ts
-msgid "Fluxer couldn't find a security key on this computer. Connect your security key and try again, or open Fluxer in your web browser and use your passkey there."
-msgstr "Fluxer не знайшоў ключ бяспекі на гэтым камп’ютары. Падключыце ключ бяспекі і паспрабуйце яшчэ раз або адкрыйце Fluxer у браўзеры і выкарыстайце ключ доступу там."
+msgid "XUSCORD couldn't find a security key on this computer. Connect your security key and try again, or open XUSCORD in your web browser and use your passkey there."
+msgstr "XUSCORD не знайшоў ключ бяспекі на гэтым камп’ютары. Падключыце ключ бяспекі і паспрабуйце яшчэ раз або адкрыйце XUSCORD у браўзеры і выкарыстайце ключ доступу там."
 
 #. Name of the section in the Operator Pass settings tab about the Fluxer Labs community. Fluxer Labs is the name of a community, keep it as is.
 #: src/features/premium/utils/PremiumMessageDescriptors.ts
@@ -17610,13 +17610,13 @@ msgstr "Fluxer Labs"
 
 #. Status shown when browser sign-in status polling gives up after repeated failures.
 #: src/features/auth/flow/auth_login_core/AuthLoginBrowserStep.tsx
-msgid "Fluxer stopped checking whether the browser approved this sign-in. It didn't lose your code."
-msgstr "Fluxer перастаў правяраць, ці ўхваліў браўзер гэты ўваход. Ваш код не страчаны."
+msgid "XUSCORD stopped checking whether the browser approved this sign-in. It didn't lose your code."
+msgstr "XUSCORD перастаў правяраць, ці ўхваліў браўзер гэты ўваход. Ваш код не страчаны."
 
 #. Shown in the modal that applies a shared theme when the theme points at files the app will not load.
 #: src/features/theme/components/modals/ThemeAcceptModal.tsx
-msgid "Fluxer won't load {count, plural, one {# file} other {# files}} that this theme links to on other sites."
-msgstr "Fluxer не загрузіць {count, plural, one {# файл} few {# файлы} many {# файлаў} other {# файла}} з іншых сайтаў, на якія спасылаецца гэта тэма."
+msgid "XUSCORD won't load {count, plural, one {# file} other {# files}} that this theme links to on other sites."
+msgstr "XUSCORD не загрузіць {count, plural, one {# файл} few {# файлы} many {# файлаў} other {# файла}} з іншых сайтаў, на якія спасылаецца гэта тэма."
 
 #. Settings search synonym. Used to match this term when the user types it in the settings search bar.
 #: src/features/user/components/settings_utils/section_registry/AccessibilitySections.ts
@@ -18831,7 +18831,7 @@ msgstr "Добра, што вы да нас дабраліся, {username}!"
 msgid "Glad you're here, {username}!"
 msgstr "Рады, што вы тут, {username}!"
 
-#. Toggle in the keybinds tab. When on, the shortcut works even when Fluxer is not focused. Keep it concise.
+#. Toggle in the keybinds tab. When on, the shortcut works even when XUSCORD is not focused. Keep it concise.
 #: src/features/user/components/modals/tabs/keybinds_tab/CustomKeybindRow.tsx
 #: src/features/user/components/modals/tabs/keybinds_tab/DefaultShortcutRow.tsx
 msgid "Global keybind"
@@ -18868,12 +18868,12 @@ msgstr "Вярніцеся і ўвядзіце дзейсны адрас эле�
 msgid "Go back to {productName} to continue."
 msgstr "Вярніцеся ў {productName}, каб працягнуць."
 
-#. Shown after approving a sign-in for an app on another device, which signs in by itself shortly. PRODUCT_NAME is the app name, such as Fluxer.
+#. Shown after approving a sign-in for an app on another device, which signs in by itself shortly. PRODUCT_NAME is the app name, such as XUSCORD.
 #: src/features/auth/flow/HandoffApprovalFlow.tsx
 msgid "Go back to the {PRODUCT_NAME} app. It finishes signing in on its own."
 msgstr "Вярніцеся ў праграму {PRODUCT_NAME}. Яна сама завершыць уваход."
 
-#. Shown after approving, when the browser has already handed the sign-in back to the desktop app. PRODUCT_NAME is the app name, such as Fluxer.
+#. Shown after approving, when the browser has already handed the sign-in back to the desktop app. PRODUCT_NAME is the app name, such as XUSCORD.
 #: src/features/auth/flow/HandoffApprovalFlow.tsx
 msgid "Go back to the {PRODUCT_NAME} app. You can close this tab."
 msgstr "Вярніцеся ў праграму {PRODUCT_NAME}. Гэту ўкладку можна закрыць."
@@ -19272,7 +19272,7 @@ msgstr "Перавызначэнне «Чалавек купляў у мінул
 msgid "Have a gift code? Redeem it to unlock {premiumProductName}."
 msgstr "Ёсць падарункавы код? Актывуйце яго, каб адкрыць {premiumProductName}."
 
-#. Friendly tagline shown on a Fluxer-branded button or upsell.
+#. Friendly tagline shown on a XUSCORD-branded button or upsell.
 #: src/features/ui/state/Modal.ts
 msgid "Having fun?"
 msgstr "Весела?"
@@ -19985,10 +19985,10 @@ msgstr "Калі камусьці пагражае непасрэдная неб
 msgid "If someone told you to paste something here, it is a scam that can hand them your {productName} account."
 msgstr "Калі хтосьці папрасіў вас уставіць сюды нешта, гэта махлярства, праз якое ў вас могуць забраць уліковы запіс {productName}."
 
-#. Hint in the desktop app while it waits for the browser, for people with more than one Fluxer app installed. "Signing in on another device?" is the label of the button below and must match its translation.
+#. Hint in the desktop app while it waits for the browser, for people with more than one XUSCORD app installed. "Signing in on another device?" is the label of the button below and must match its translation.
 #: src/features/auth/flow/auth_login_core/AuthLoginBrowserStep.tsx
-msgid "If the link opens a different Fluxer app, select \"Signing in on another device?\" and type the code in your browser instead."
-msgstr "Калі спасылка адкрывае іншую праграму Fluxer, выберыце «Уваходзіце з іншай прылады?» і ўвядзіце код у браўзеры."
+msgid "If the link opens a different XUSCORD app, select \"Signing in on another device?\" and type the code in your browser instead."
+msgstr "Калі спасылка адкрывае іншую праграму XUSCORD, выберыце «Уваходзіце з іншай прылады?» і ўвядзіце код у браўзеры."
 
 #. Helper text under the Explain the problem field on the details step of the DSA report form.
 #: src/features/moderation/components/report/ReportStepDetails.tsx
@@ -20021,8 +20021,8 @@ msgstr "Калі ваш плацежны адрас у Бразіліі або �
 
 #. Help on the setup token screen, followed by a terminal command. rexctl is a name that must not be translated.
 #: src/features/app/components/setup/SetupTokenStep.tsx
-msgid "If you installed Fluxer with rexctl, it printed the token when it finished. Run this on your server to show it again."
-msgstr "Калі вы ўсталявалі Fluxer праз rexctl, ён вывеў маркёр пасля завяршэння. Выканайце гэту каманду на сваім серверы, каб паказаць яго зноў."
+msgid "If you installed XUSCORD with rexctl, it printed the token when it finished. Run this on your server to show it again."
+msgstr "Калі вы ўсталявалі XUSCORD праз rexctl, ён вывеў маркёр пасля завяршэння. Выканайце гэту каманду на сваім серверы, каб паказаць яго зноў."
 
 #. What the app shows when no symbol is set, in the setup wizard.
 #: src/features/app/components/setup/SetupBrandingAssetField.tsx
@@ -20031,8 +20031,8 @@ msgstr "Калі пакінуць пустым, у спісах будзе зн�
 
 #. What the app shows when no wordmark is set, in the setup wizard.
 #: src/features/app/components/setup/SetupBrandingAssetField.tsx
-msgid "If you leave it empty, the product name shows as plain text, or as the Fluxer wordmark while the product name is Fluxer."
-msgstr "Калі пакінуць пустым, назва прадукту паказваецца звычайным тэкстам, а калі прадукт называецца Fluxer, то тэкставым лагатыпам Fluxer."
+msgid "If you leave it empty, the product name shows as plain text, or as the XUSCORD wordmark while the product name is XUSCORD."
+msgstr "Калі пакінуць пустым, назва прадукту паказваецца звычайным тэкстам, а калі прадукт называецца XUSCORD, то тэкставым лагатыпам XUSCORD."
 
 #. What the app shows when no sign-in background is set, in the setup wizard.
 #: src/features/app/components/setup/SetupBrandingAssetField.tsx
@@ -20041,8 +20041,8 @@ msgstr "Калі пакінуць пустым, старонка ўваходу 
 
 #. What the app shows when no logo is set, in the setup wizard.
 #: src/features/app/components/setup/SetupBrandingAssetField.tsx
-msgid "If you leave it empty, the sign-in page uses your app icon or symbol. Without those, it shows the Fluxer logo while the product name is Fluxer, and no image for any other name."
-msgstr "Калі пакінуць пустым, на старонцы ўваходу будзе значок праграмы або сімвал. Калі іх няма, паказваецца лагатып Fluxer, калі прадукт называецца Fluxer, а пры любой іншай назве відарыс не паказваецца."
+msgid "If you leave it empty, the sign-in page uses your app icon or symbol. Without those, it shows the XUSCORD logo while the product name is XUSCORD, and no image for any other name."
+msgstr "Калі пакінуць пустым, на старонцы ўваходу будзе значок праграмы або сімвал. Калі іх няма, паказваецца лагатып XUSCORD, калі прадукт называецца XUSCORD, а пры любой іншай назве відарыс не паказваецца."
 
 #. What the app shows when no dark mode favicon is set, in the setup wizard.
 #: src/features/app/components/setup/SetupBrandingAssetField.tsx
@@ -20051,23 +20051,23 @@ msgstr "Калі пакінуць пустым, укладка паказвае 
 
 #. What the app shows when no favicon is set, in the setup wizard.
 #: src/features/app/components/setup/SetupBrandingAssetField.tsx
-msgid "If you leave it empty, the tab uses your app icon, or the Fluxer icon if that is empty too."
-msgstr "Калі пакінуць пустым, укладка выкарыстоўвае значок праграмы, а калі няма і яго, то значок Fluxer."
+msgid "If you leave it empty, the tab uses your app icon, or the XUSCORD icon if that is empty too."
+msgstr "Калі пакінуць пустым, укладка выкарыстоўвае значок праграмы, а калі няма і яго, то значок XUSCORD."
 
 #. What the app shows when no app icon is set, in the setup wizard.
 #: src/features/app/components/setup/SetupBrandingAssetField.tsx
-msgid "If you leave it empty, those places show the Fluxer icon."
-msgstr "Калі пакінуць пустым, у гэтых месцах паказваецца значок Fluxer."
+msgid "If you leave it empty, those places show the XUSCORD icon."
+msgstr "Калі пакінуць пустым, у гэтых месцах паказваецца значок XUSCORD."
 
 #. Line on the network blocked screen when the network is on a list of networks the instance does not accept. The link is the support email address.
 #: src/features/auth/flow/AccountRestrictionScreen.tsx
 msgid "If you need help, email <0>{email}</0>."
 msgstr "Калі вам патрэбна дапамога, напішыце на <0>{email}</0>."
 
-#. Help on the setup token screen for someone who installed Fluxer without rexctl. FLUXER_SETUP_TOKEN and rexctl must not be translated.
+#. Help on the setup token screen for someone who installed XUSCORD without rexctl. FLUXER_SETUP_TOKEN and rexctl must not be translated.
 #: src/features/app/components/setup/SetupTokenStep.tsx
-msgid "If you run Fluxer without rexctl, set FLUXER_SETUP_TOKEN to a value of at least 32 characters that you choose, restart Fluxer, and enter that value here."
-msgstr "Калі вы запускаеце Fluxer без rexctl, задайце для FLUXER_SETUP_TOKEN уласнае значэнне даўжынёй не менш за 32 сімвалы, перазапусціце Fluxer і ўвядзіце гэта значэнне тут."
+msgid "If you run XUSCORD without rexctl, set FLUXER_SETUP_TOKEN to a value of at least 32 characters that you choose, restart XUSCORD, and enter that value here."
+msgstr "Калі вы запускаеце XUSCORD без rexctl, задайце для FLUXER_SETUP_TOKEN уласнае значэнне даўжынёй не менш за 32 сімвалы, перазапусціце XUSCORD і ўвядзіце гэта значэнне тут."
 
 #: src/features/user/components/modals/FluxerTagChangeModal.tsx
 msgid "If you save this username, your tag will reroll randomly when your {PREMIUM_PRODUCT_NAME} expires on <0>{premiumExpiresAtLabel}</0>, unless it renews."
@@ -20248,20 +20248,20 @@ msgstr "Запампаваны відарыс"
 msgid "Images"
 msgstr "Выявы"
 
-#. Label in the sensitive content settings, shown when the Fluxer app for iPhone, iPad or Android sent the age on the Apple or Google account and it says the person is an adult.
+#. Label in the sensitive content settings, shown when the XUSCORD app for iPhone, iPad or Android sent the age on the Apple or Google account and it says the person is an adult.
 #: src/features/user/components/modals/tabs/privacy_safety_tab/AgeRangeSection.tsx
 msgid "Images and videos in 18+ channels show without the blur"
 msgstr "Відарысы і відэа ў каналах 18+ паказваюцца без размыцця"
 
-#. Note in the sensitive content settings for people whose media in 18+ channels is blurred by default. The Fluxer app is the app for iPhone, iPad or Android.
+#. Note in the sensitive content settings for people whose media in 18+ channels is blurred by default. The XUSCORD app is the app for iPhone, iPad or Android.
 #: src/features/user/components/modals/tabs/privacy_safety_tab/SensitiveContentTab.tsx
-msgid "Images and videos in 18+ channels start blurred. Click one to show it. If Apple or Google already knows you're an adult, you can share that once in the settings of the Fluxer app for iPhone, iPad or Android to skip the blur."
-msgstr "Відарысы і відэа ў каналах 18+ спачатку размытыя. Націсніце на відарыс або відэа, каб паказаць яго. Калі Apple або Google ужо ведае, што вы дарослы, вы можаце адзін раз падзяліцца гэтым у наладах праграмы Fluxer для iPhone, iPad або Android, каб бачыць іх без размыцця."
+msgid "Images and videos in 18+ channels start blurred. Click one to show it. If Apple or Google already knows you're an adult, you can share that once in the settings of the XUSCORD app for iPhone, iPad or Android to skip the blur."
+msgstr "Відарысы і відэа ў каналах 18+ спачатку размытыя. Націсніце на відарыс або відэа, каб паказаць яго. Калі Apple або Google ужо ведае, што вы дарослы, вы можаце адзін раз падзяліцца гэтым у наладах праграмы XUSCORD для iPhone, iPad або Android, каб бачыць іх без размыцця."
 
-#. Note in the sensitive content settings for people whose media in 18+ channels is blurred by default. The Fluxer app is the app for iPhone, iPad or Android.
+#. Note in the sensitive content settings for people whose media in 18+ channels is blurred by default. The XUSCORD app is the app for iPhone, iPad or Android.
 #: src/features/user/components/modals/tabs/privacy_safety_tab/SensitiveContentTab.tsx
-msgid "Images and videos in 18+ channels start blurred. Click one to show it. If Apple or Google already knows you're an adult, you can share that once in the settings of the Fluxer app for iPhone, iPad or Android to skip the blur. <0>Learn more</0>"
-msgstr "Відарысы і відэа ў каналах 18+ спачатку размытыя. Націсніце на відарыс або відэа, каб паказаць яго. Калі Apple або Google ужо ведае, што вы дарослы, вы можаце адзін раз падзяліцца гэтым у наладах праграмы Fluxer для iPhone, iPad або Android, каб бачыць іх без размыцця. <0>Даведацца больш</0>"
+msgid "Images and videos in 18+ channels start blurred. Click one to show it. If Apple or Google already knows you're an adult, you can share that once in the settings of the XUSCORD app for iPhone, iPad or Android to skip the blur. <0>Learn more</0>"
+msgstr "Відарысы і відэа ў каналах 18+ спачатку размытыя. Націсніце на відарыс або відэа, каб паказаць яго. Калі Apple або Google ужо ведае, што вы дарослы, вы можаце адзін раз падзяліцца гэтым у наладах праграмы XUSCORD для iPhone, iPad або Android, каб бачыць іх без размыцця. <0>Даведацца больш</0>"
 
 #: src/features/messaging/components/alerts/AttachmentPermissionDeniedModal.tsx
 msgid "Images pasted from your clipboard are sent as attachments, and you don't have permission to attach files in this channel."
@@ -20958,7 +20958,7 @@ msgstr "Запрашэнне створана"
 msgid "Invite deleted"
 msgstr "Запрашэнне выдалена"
 
-#. Fallback header on the invite modal when no community context is available. Refers to inviting friends to Fluxer.
+#. Fallback header on the invite modal when no community context is available. Refers to inviting friends to XUSCORD.
 #: src/features/invite/components/modals/InviteModal.tsx
 msgid "Invite friends"
 msgstr "Запрасіць сяброў"
@@ -21130,7 +21130,7 @@ msgstr "Запрашэнні ў гэту суполку цяпер прыпын�
 msgid "Invites are paused after a suspected raid"
 msgstr "Запрашэнні прыпынены праз падазрэнне на рэйд"
 
-#. Invite settings notice shown when automated raid protection pauses invites. productName is the Fluxer product name.
+#. Invite settings notice shown when automated raid protection pauses invites. productName is the XUSCORD product name.
 #: src/features/invite/utils/InviteMessageDescriptors.ts
 msgid "Invites are paused because {productName} detected a potential raid. New users can't join right now."
 msgstr "Запрашэнні прыпынены, бо {productName} выявіў магчымы рэйд. Новыя карыстальнікі цяпер не могуць далучыцца."
@@ -21168,7 +21168,7 @@ msgstr "Запрашэнні прыпынены"
 msgid "Invites to {communityName} are currently disabled"
 msgstr "Запрашэнні ў {communityName} цяпер адключаны"
 
-#. Guild nagbar body shown when invite links are paused because raid detection is active. {communityName} is the community name and {productName} is Fluxer.
+#. Guild nagbar body shown when invite links are paused because raid detection is active. {communityName} is the community name and {productName} is XUSCORD.
 #: src/features/app/components/layout/GuildLayout.tsx
 msgid "Invites to {communityName} are currently disabled because {productName} detected a potential raid. New people cannot join right now."
 msgstr "Запрашэнні ў {communityName} цяпер адключаны, бо {productName} выявіў магчымы рэйд. Новыя людзі цяпер не могуць далучыцца."
@@ -21430,7 +21430,7 @@ msgstr "Далучыцца, не пачынаючы эфір."
 msgid "Joined"
 msgstr "Вы далучыліся"
 
-#. Community members table column header for the date the account joined Fluxer.
+#. Community members table column header for the date the account joined XUSCORD.
 #: src/features/channel/components/guild_members_page/MembersTableHeaderRow.tsx
 msgid "Joined {productName}"
 msgstr "Дата далучэння да {productName}"
@@ -22153,8 +22153,8 @@ msgstr "Дазваляе рэжыму рацыі і спалучэнням кл�
 
 #. Helper text under the "Allow 18+ content on iPhone and iPad" switch. "Show" is the sensitive media option name and must match its translation.
 #: src/features/user/components/modals/tabs/privacy_safety_tab/SensitiveContentTab.tsx
-msgid "Lets you open communities and channels marked 18+ in the Fluxer app for iPhone and iPad, and choose \"Show\" for sensitive media there. You can only change this on the web or on desktop."
-msgstr "Дазваляе адкрываць суполкі і каналы з адзнакай 18+ у праграме Fluxer для iPhone і iPad і выбіраць там «Паказаць» для адчувальных медыя. Змяніць гэта можна толькі ў вэб-версіі або на камп’ютары."
+msgid "Lets you open communities and channels marked 18+ in the XUSCORD app for iPhone and iPad, and choose \"Show\" for sensitive media there. You can only change this on the web or on desktop."
+msgstr "Дазваляе адкрываць суполкі і каналы з адзнакай 18+ у праграме XUSCORD для iPhone і iPad і выбіраць там «Паказаць» для адчувальных медыя. Змяніць гэта можна толькі ў вэб-версіі або на камп’ютары."
 
 #: src/features/user/components/modals/tabs/account_security_tab/RecoveryKitSettings.tsx
 msgid "Lets you reset your password if you forget it."
@@ -22787,7 +22787,7 @@ msgstr "Зрабіць уладальнікам групы"
 msgid "Make it look like yours"
 msgstr "Зрабіце яго сваім"
 
-#. Shown above the code on the browser approval page when the app cannot be signed in automatically. PRODUCT_NAME is the app name, such as Fluxer.
+#. Shown above the code on the browser approval page when the app cannot be signed in automatically. PRODUCT_NAME is the app name, such as XUSCORD.
 #: src/features/auth/flow/HandoffApprovalFlow.tsx
 msgid "Make sure this code matches the one in the {PRODUCT_NAME} app."
 msgstr "Пераканайцеся, што гэты код супадае з кодам у праграме {PRODUCT_NAME}."
@@ -24049,7 +24049,7 @@ msgstr "Адсутнічае код SSO. Увайдзіце яшчэ раз."
 msgid "Misspelled words"
 msgstr "Словы з памылкамі"
 
-#. Developer / debug surface — keep terse and technical. Label in the developer Nagbar controls panel for the banner that points to the Fluxer app on the App Store and Google Play.
+#. Developer / debug surface — keep terse and technical. Label in the developer Nagbar controls panel for the banner that points to the XUSCORD app on the App Store and Google Play.
 #: src/features/devtools/components/NagbarControls.ts
 msgid "Mobile app nagbar"
 msgstr ""
@@ -24310,8 +24310,8 @@ msgstr "Перамясціць усе прылады ў…"
 
 #. Button in the quick CSS editor window that moves the editor back into a panel inside the app.
 #: src/features/theme_settings/components/QuickCssWorkspace.tsx
-msgid "Move back into Fluxer"
-msgstr "Вярнуць у Fluxer"
+msgid "Move back into XUSCORD"
+msgstr "Вярнуць у XUSCORD"
 
 #. Label in the keybinds tab.
 #: src/features/user/components/modals/tabs/keybinds_tab/AssignableActionOptions.ts
@@ -26390,7 +26390,7 @@ msgstr "Прапанова адклікана. Пропуск застаецца
 msgid "Offered to {name}"
 msgstr "Прапанавана: {name}"
 
-#. Accessible label for identifying the official Fluxer instance.
+#. Accessible label for identifying the official XUSCORD instance.
 #: src/features/i18n/utils/CommonMessageDescriptors.ts
 msgid "Official instance"
 msgstr "Афіцыйны экзэмпляр"
@@ -26763,8 +26763,8 @@ msgstr "Толькі выбраныя"
 
 #. Warning in Settings > Themes and in the modal that applies a shared theme. Trusting a site lets quick CSS and themes load images from it, and CSS can make the browser load different images depending on what the app shows.
 #: src/features/theme_settings/utils/ThemeSettingsMessageDescriptors.ts
-msgid "Only trust sites you know. A site you trust can see your IP address, when you have Fluxer open and some of what's on your screen."
-msgstr "Давярайце толькі знаёмым сайтам. Сайт, якому вы давяраеце, можа бачыць ваш IP-адрас, тое, калі ў вас адкрыты Fluxer, і частку таго, што ў вас на экране."
+msgid "Only trust sites you know. A site you trust can see your IP address, when you have XUSCORD open and some of what's on your screen."
+msgstr "Давярайце толькі знаёмым сайтам. Сайт, якому вы давяраеце, можа бачыць ваш IP-адрас, тое, калі ў вас адкрыты XUSCORD, і частку таго, што ў вас на экране."
 
 #. Body of the error modal shown when a non-Visionary user tries to rejoin a gated Plutonium community.
 #: src/features/app/components/dialogs/components/plutonium/hooks/useCommunityActions.tsx
@@ -26842,7 +26842,7 @@ msgstr "Адкрыць {name}"
 msgid "Open {premiumProductFullName}"
 msgstr "Адкрыць {premiumProductFullName}"
 
-#. Button on the browser page after approving that opens the desktop app again if it did not come to the front. PRODUCT_NAME is the app name, such as Fluxer.
+#. Button on the browser page after approving that opens the desktop app again if it did not come to the front. PRODUCT_NAME is the app name, such as XUSCORD.
 #: src/features/auth/flow/HandoffApprovalFlow.tsx
 msgid "Open {PRODUCT_NAME}"
 msgstr "Адкрыць {PRODUCT_NAME}"
@@ -26997,7 +26997,7 @@ msgstr "Адкрыць меню суполкі {guildName}"
 msgid "Open date picker"
 msgstr "Адкрыць каляндар"
 
-#. Button label that opens the Fluxer desktop downloads page in a browser.
+#. Button label that opens the XUSCORD desktop downloads page in a browser.
 #: src/features/updater/commands/UpdaterModalCommands.tsx
 msgid "Open desktop downloads"
 msgstr "Адкрыць старонку спампоўкі праграмы для камп’ютара"
@@ -27272,7 +27272,7 @@ msgstr "Адкрыйце «Сістэмныя налады» → «Прыват�
 msgid "Open template JSON"
 msgstr "Адкрыць JSON шаблона"
 
-#. Explains where the code comes from, under the title of the browser page where it is typed. The code is shown by the app the user is signing in to, not by an app that is already signed in. "Signing in on another device?" is the label of a button in that app and must match its translation exactly. PRODUCT_NAME is the app name, such as Fluxer.
+#. Explains where the code comes from, under the title of the browser page where it is typed. The code is shown by the app the user is signing in to, not by an app that is already signed in. "Signing in on another device?" is the label of a button in that app and must match its translation exactly. PRODUCT_NAME is the app name, such as XUSCORD.
 #: src/features/auth/flow/HandoffApprovalFlow.tsx
 msgid "Open the {PRODUCT_NAME} app you're signing in to, select \"Signing in on another device?\" and type the code it shows here. Only enter a code from a device you control."
 msgstr "Адкрыйце праграму {PRODUCT_NAME}, у якую вы ўваходзіце, выберыце «Уваходзіце з іншай прылады?» і ўвядзіце тут код, які яна пакажа. Уводзьце код толькі з прылады, якую вы кантралюеце."
@@ -27445,8 +27445,8 @@ msgstr "Умовы Operator Pass"
 
 #. Alternative text of the screenshot on a slide in the Operator Pass checkout dialog, read out by screen readers. The screenshot shows a short chat in the #operators channel. Operators are the people who have an Operator Pass, keep the word Operators in English. Fluxer Labs is the name of the official community, keep it unchanged. #operators is the channel's literal name, keep it unchanged. Talking means chatting with each other, never asking for or giving support. No trailing punctuation.
 #: src/features/premium/components/operator_pass/checkout/OperatorPassShowcaseSlides.ts
-msgid "Operators and the Fluxer Team talking about self-hosting in the #operators channel of Fluxer Labs"
-msgstr "Аператары і каманда Fluxer размаўляюць пра запуск на ўласным серверы ў канале #operators суполкі Fluxer Labs"
+msgid "Operators and the XUSCORD Team talking about self-hosting in the #operators channel of Fluxer Labs"
+msgstr "Аператары і каманда XUSCORD размаўляюць пра запуск на ўласным серверы ў канале #operators суполкі Fluxer Labs"
 
 #. Heading of the Operators' wall section in the Operator Pass settings tab. Operators' wall is the name of a section of the homepage.
 #: src/features/premium/utils/PremiumMessageDescriptors.ts
@@ -28246,8 +28246,8 @@ msgstr "Людзі рэгіструюцца па адрасе электронн
 
 #. Description of leaving the push relay off in the setup wizard.
 #: src/features/app/components/setup/SetupPolicySteps.tsx
-msgid "People using the Fluxer mobile apps won't get notifications from your instance. You can turn this on later in the admin panel."
-msgstr "Карыстальнікі мабільных праграм Fluxer не будуць атрымліваць апавяшчэнні ад вашага экзэмпляра. Уключыць гэта можна пазней у панэлі адміністратара."
+msgid "People using the XUSCORD mobile apps won't get notifications from your instance. You can turn this on later in the admin panel."
+msgstr "Карыстальнікі мабільных праграм XUSCORD не будуць атрымліваць апавяшчэнні ад вашага экзэмпляра. Уключыць гэта можна пазней у панэлі адміністратара."
 
 #. Description under the "Anyone in my communities" privacy setup option.
 #: src/features/user/components/modals/PrivacySetupModal.tsx
@@ -29444,7 +29444,7 @@ msgstr "Займеннікі"
 msgid "Pronouns: "
 msgstr "Займеннікі: "
 
-#. Nagbar body shown to Visionary premium users who have not enabled two-factor authentication. {productName} is Fluxer.
+#. Nagbar body shown to Visionary premium users who have not enabled two-factor authentication. {productName} is XUSCORD.
 #: src/features/app/components/layout/app_layout/nagbars/VisionaryMfaNagbar.tsx
 msgid "Protect your Visionary account by enabling two-factor authentication. Thanks for supporting {productName}!"
 msgstr "Абараніце свой уліковы запіс Visionary: уключыце двухфактарную аўтэнтыфікацыю. Дзякуй, што падтрымліваеце {productName}!"
@@ -29821,7 +29821,7 @@ msgstr "Выйсці"
 msgid "Quit {appName}"
 msgstr "Выйсці з {appName}"
 
-#. Detail line in the native dialog shown when the desktop app cannot open its local data store. {appName} is the desktop app name (typically Fluxer).
+#. Detail line in the native dialog shown when the desktop app cannot open its local data store. {appName} is the desktop app name (typically XUSCORD).
 #: src/features/platform/utils/DesktopLocaleBridge.ts
 msgid "Quit {appName}, make sure no other copy is running, and open it again."
 msgstr "Выйдзіце з {appName}, пераканайцеся, што іншая копія не запушчана, і адкрыйце праграму зноў."
@@ -30405,7 +30405,7 @@ msgstr "Затрымка адпускання"
 msgid "Reload"
 msgstr "Перазагрузіць"
 
-#. Tray menu item shown only while a downloaded update of the app files is waiting. Clicking it reloads the window to apply it. {appName} is the desktop app name (typically Fluxer).
+#. Tray menu item shown only while a downloaded update of the app files is waiting. Clicking it reloads the window to apply it. {appName} is the desktop app name (typically XUSCORD).
 #: src/features/platform/utils/DesktopLocaleBridge.ts
 msgid "Reload {appName} to update"
 msgstr "Перазагрузіць {appName}, каб абнавіць"
@@ -30466,7 +30466,7 @@ msgstr "Запамінаць памер і размяшчэнне акна"
 #. Action label for removing the selected item from a list or relationship.
 #. Action label for removing the selected item from a list or relationship.
 #. Action label for removing the selected item from a list or relationship.
-#. Button in the sensitive content settings, and in its dialog, that removes the age the Fluxer app sent from the Apple or Google account.
+#. Button in the sensitive content settings, and in its dialog, that removes the age the XUSCORD app sent from the Apple or Google account.
 #. Button label for removing the current webhook avatar image.
 #. Button or menu action label in the channel and chat message reactions sheet. Keep it concise. Keep the tone plain and specific.
 #. Button that clears the default reaction or deletes a tag in forum settings.
@@ -30714,7 +30714,7 @@ msgstr "Прыбраць стыкер"
 msgid "Remove tag {tag}"
 msgstr "Прыбраць тэг {tag}"
 
-#. Title of the dialog shown before removing the age that the Fluxer app for iPhone, iPad or Android sent from the Apple or Google account.
+#. Title of the dialog shown before removing the age that the XUSCORD app for iPhone, iPad or Android sent from the Apple or Google account.
 #: src/features/user/components/modals/tabs/privacy_safety_tab/AgeRangeSection.tsx
 msgid "Remove the age we got from Apple or Google?"
 msgstr "Выдаліць узрост, атрыманы ад Apple або Google?"
@@ -31716,7 +31716,7 @@ msgstr "Улічваць намер адпраўніка без папярэдж
 msgid "Restart {appName}"
 msgstr "Перазапусціць {appName}"
 
-#. Tray menu item shown only while a downloaded update of the desktop app itself is waiting. Clicking it restarts the app to apply it. {appName} is the desktop app name (typically Fluxer).
+#. Tray menu item shown only while a downloaded update of the desktop app itself is waiting. Clicking it restarts the app to apply it. {appName} is the desktop app name (typically XUSCORD).
 #: src/features/platform/utils/DesktopLocaleBridge.ts
 msgid "Restart {appName} to update"
 msgstr "Перазапусціць {appName}, каб абнавіць"
@@ -32162,8 +32162,8 @@ msgstr "Запускаць пры ўваходзе ў сістэму"
 
 #. Help on the setup token screen of an instance in a container whose tool the app does not know, followed by a terminal command.
 #: src/features/app/components/setup/SetupTokenStep.tsx
-msgid "Run this in the Fluxer container to show the token."
-msgstr "Каб паказаць маркёр, выканайце гэтую каманду ў кантэйнеры Fluxer."
+msgid "Run this in the XUSCORD container to show the token."
+msgstr "Каб паказаць маркёр, выканайце гэтую каманду ў кантэйнеры XUSCORD."
 
 #. Help on the setup token screen of an instance run with systemd, Docker or Podman, followed by a terminal command.
 #: src/features/app/components/setup/SetupTokenStep.tsx
@@ -33368,7 +33368,7 @@ msgstr ""
 msgid "Send a direct message to a user."
 msgstr "Адправіць прыватнае паведамленне карыстальніку."
 
-#. Body of the staff-only add-friend confirmation modal. The staff override is a Fluxer-staff-only feature that bypasses the normal request flow. {userName} is the target user.
+#. Body of the staff-only add-friend confirmation modal. The staff override is a XUSCORD-staff-only feature that bypasses the normal request flow. {userName} is the target user.
 #: src/features/relationship/utils/RelationshipActionUtils.tsx
 msgid "Send a friend request to {userName}, or use the staff override to add them immediately."
 msgstr "Адправіць запыт у сябры карыстальніку {userName} або дадаць адразу з правамі супрацоўніка."
@@ -33535,8 +33535,8 @@ msgstr "Адпраўляйце паведамленні, відарысы, GIF-�
 
 #. Setup wizard title for the push relay consent.
 #: src/features/app/components/setup/SetupPolicySteps.tsx
-msgid "Send notifications to the Fluxer mobile apps?"
-msgstr "Адпраўляць апавяшчэнні ў мабільныя праграмы Fluxer?"
+msgid "Send notifications to the XUSCORD mobile apps?"
+msgstr "Адпраўляць апавяшчэнні ў мабільныя праграмы XUSCORD?"
 
 #. Button that confirms offering an Operator Pass to someone. They can then accept or decline it.
 #: src/features/premium/components/operator_pass/OperatorPassPassItOnModal.tsx
@@ -33961,8 +33961,8 @@ msgstr "Ставіцца на паведамленні, якія могуць п
 
 #. Describes a CSS attribute in the "Reference" tab of the quick CSS editor.
 #: src/features/theme_settings/editor/AppSelectors.ts
-msgid "Set on messages that Fluxer sends, such as when someone joins."
-msgstr "Ставіцца на паведамленні, якія адпраўляе Fluxer, напрыклад калі хтосьці далучаецца."
+msgid "Set on messages that XUSCORD sends, such as when someone joins."
+msgstr "Ставіцца на паведамленні, якія адпраўляе XUSCORD, напрыклад калі хтосьці далучаецца."
 
 #. Describes a CSS attribute in the "Reference" tab of the quick CSS editor.
 #: src/features/theme_settings/editor/AppSelectors.ts
@@ -34248,7 +34248,7 @@ msgstr "Некалькі чалавек пішуць…"
 msgid "Share"
 msgstr "Абагуліць"
 
-#. Switch label in the web stream setup modal. When on, Fluxer uploads a still image of the stream so people can see it before watching.
+#. Switch label in the web stream setup modal. When on, XUSCORD uploads a still image of the stream so people can see it before watching.
 #: src/features/voice/components/modals/screen_share_picker_modal/WebStreamSetupModal.tsx
 msgid "Share a preview image"
 msgstr "Абагульваць відарыс папярэдняга прагляду"
@@ -34450,7 +34450,7 @@ msgstr "Паказваць"
 msgid "Show {appName}"
 msgstr "Паказаць {appName}"
 
-#. Screen reader label for the switch next to one badge in the "Badges" profile settings. {badgeLabel} is the badge name, such as "Fluxer Staff" or "Operator Pass since November 14, 2026".
+#. Screen reader label for the switch next to one badge in the "Badges" profile settings. {badgeLabel} is the badge name, such as "XUSCORD Staff" or "Operator Pass since November 14, 2026".
 #: src/features/user/components/modals/tabs/my_profile_tab/ProfileBadgeSettings.tsx
 msgid "Show {badgeLabel} on your profile"
 msgstr "Паказваць {badgeLabel} у вашым профілі"
@@ -35102,12 +35102,12 @@ msgstr "Каб працягнуць, увайдзіце або стварыце 
 msgid "Sign in or create an account to get {premiumProductName}"
 msgstr "Увайдзіце або стварыце ўліковы запіс, каб атрымаць {premiumProductName}"
 
-#. Shown in the desktop app while it waits for the browser. instanceName is the server name, such as Fluxer.
+#. Shown in the desktop app while it waits for the browser. instanceName is the server name, such as XUSCORD.
 #: src/features/auth/flow/auth_login_core/AuthLoginBrowserStep.tsx
 msgid "Sign in to {instanceName} in your browser and confirm. This app finishes signing in on its own."
 msgstr "Увайдзіце ў {instanceName} у браўзеры і пацвердзіце. Гэта праграма сама завершыць уваход."
 
-#. Shown in the desktop app above the code when the browser cannot return the sign-in automatically. instanceName is the server name, such as Fluxer.
+#. Shown in the desktop app above the code when the browser cannot return the sign-in automatically. instanceName is the server name, such as XUSCORD.
 #: src/features/auth/flow/auth_login_core/AuthLoginBrowserStep.tsx
 msgid "Sign in to {instanceName} in your browser, and check that it shows this code:"
 msgstr "Увайдзіце ў {instanceName} у браўзеры і праверце, ці паказаны там гэты код:"
@@ -35126,17 +35126,17 @@ msgstr "Увайдзіце, каб атрымаць падарунак"
 msgid "Sign in to finish setup"
 msgstr "Увайдзіце, каб завяршыць наладку"
 
-#. Title of the browser page where the user approves signing in to an app that asked for it. PRODUCT_NAME is the app name, such as Fluxer.
+#. Title of the browser page where the user approves signing in to an app that asked for it. PRODUCT_NAME is the app name, such as XUSCORD.
 #: src/features/auth/flow/HandoffApprovalFlow.tsx
 msgid "Sign in to the {PRODUCT_NAME} app"
 msgstr "Уваход у праграму {PRODUCT_NAME}"
 
-#. Title of the browser page where the user approves signing in to the desktop app that opened it. PRODUCT_NAME is the app name, such as Fluxer.
+#. Title of the browser page where the user approves signing in to the desktop app that opened it. PRODUCT_NAME is the app name, such as XUSCORD.
 #: src/features/auth/flow/HandoffApprovalFlow.tsx
 msgid "Sign in to the {PRODUCT_NAME} desktop app"
 msgstr "Уваход у праграму {PRODUCT_NAME} для камп’ютара"
 
-#. Title of the browser page where the user approves signing in to the mobile app that asked for it. PRODUCT_NAME is the app name, such as Fluxer.
+#. Title of the browser page where the user approves signing in to the mobile app that asked for it. PRODUCT_NAME is the app name, such as XUSCORD.
 #: src/features/auth/flow/HandoffApprovalFlow.tsx
 msgid "Sign in to the {PRODUCT_NAME} mobile app"
 msgstr "Уваход у мабільную праграму {PRODUCT_NAME}"
@@ -37437,7 +37437,7 @@ msgstr "Сістэма"
 msgid "System & welcome"
 msgstr "Сістэма і прывітанні"
 
-#. Read-only system DM barrier message. productName is the Fluxer product name.
+#. Read-only system DM barrier message. productName is the XUSCORD product name.
 #: src/features/channel/components/barriers/BarrierComponents.tsx
 msgid "System announcements from {productName} staff. You can't reply here."
 msgstr "Сістэмныя аб’явы ад каманды {productName}. Адказваць тут нельга."
@@ -37841,7 +37841,7 @@ msgstr "Дзякуй, што паведамілі. Само па сабе гэт
 msgid "That account can't receive a pass right now, for example because it's being deleted or can't have an Operator Pass."
 msgstr "Гэты ўліковы запіс цяпер не можа атрымаць пропуск — напрыклад, ён выдаляецца або не можа мець Operator Pass."
 
-#. Error in the browser when a code typed from the app is not found. instanceHost is the server the browser checked, such as api.fluxer.app. productName is the app name, such as Fluxer.
+#. Error in the browser when a code typed from the app is not found. instanceHost is the server the browser checked, such as api.fluxer.app. productName is the app name, such as XUSCORD.
 #: src/features/auth/flow/auth_login_core/useDesktopHandoffFlow.ts
 msgid "That code is not valid on {instanceHost}. Check the code in the {productName} app and try again."
 msgstr "Гэты код не дзейнічае на {instanceHost}. Праверце код у праграме {productName} і паспрабуйце яшчэ раз."
@@ -37911,7 +37911,7 @@ msgstr "Гэта ўсе."
 msgid "The {PRODUCT_NAME} app asked to sign in as {requestedIdentifier}, but you chose {name}."
 msgstr "Праграма {PRODUCT_NAME} папрасіла ўвайсці як {requestedIdentifier}, але вы выбралі {name}."
 
-#. Shown after the user cancelled the sign-in request in the browser. PRODUCT_NAME is the app name, such as Fluxer.
+#. Shown after the user cancelled the sign-in request in the browser. PRODUCT_NAME is the app name, such as XUSCORD.
 #: src/features/auth/flow/HandoffApprovalFlow.tsx
 msgid "The {PRODUCT_NAME} app was not signed in. You can close this tab."
 msgstr "Уваход у праграму {PRODUCT_NAME} не выкананы. Гэту ўкладку можна закрыць."
@@ -37961,8 +37961,8 @@ msgstr "Праграма аварыйна завяршылася. Правяра
 
 #. Text under the heading The Operator badge on a slide in the Operator Pass checkout dialog. The quoted example is the text on the badge, translate it the way the app shows it in your language. Operator badge is a name, keep Operator in English. Never add a word that says how long the badge lasts.
 #: src/features/premium/components/operator_pass/checkout/OperatorPassShowcaseSlides.ts
-msgid "The badge on your Fluxer profile shows when you got your pass, like \"Operator Pass since November 2026\". You can hide it, or just its date, in your settings at any time."
-msgstr "Значок у вашым профілі Fluxer паказвае, калі вы атрымалі пропуск, напрыклад «Operator Pass з лістапада 2026». Схаваць яго або толькі дату можна ў наладах у любы час."
+msgid "The badge on your XUSCORD profile shows when you got your pass, like \"Operator Pass since November 2026\". You can hide it, or just its date, in your settings at any time."
+msgstr "Значок у вашым профілі XUSCORD паказвае, калі вы атрымалі пропуск, напрыклад «Operator Pass з лістапада 2026». Схаваць яго або толькі дату можна ў наладах у любы час."
 
 #. Activity log detail line under a lifted ban, for a temporary ban that had already ended on its own before it was lifted. A ban is the community ban, not the feature that blocks a user. {date} is when the ban ended, shown as a formatted date and time.
 #: src/features/guild/utils/guild_tabs/audit_log/AuditLogMemberMessages.ts
@@ -38041,13 +38041,13 @@ msgstr "Файл, які вы спрабуеце запампаваць, пер�
 
 #. Helper text under "Images and videos in 18+ channels show without the blur" in the sensitive content settings.
 #: src/features/user/components/modals/tabs/privacy_safety_tab/AgeRangeSection.tsx
-msgid "The Fluxer app sent us the age on your Apple or Google account, and it says you're an adult, so you don't have to click each image or video to show it. This doesn't change your date of birth."
-msgstr "Праграма Fluxer перадала нам узрост з вашага ўліковага запісу Apple або Google, і паводле яго вы дарослы, таму вам не трэба націскаць на кожны відарыс або відэа, каб паказаць іх. Гэта не змяняе вашу дату нараджэння."
+msgid "The XUSCORD app sent us the age on your Apple or Google account, and it says you're an adult, so you don't have to click each image or video to show it. This doesn't change your date of birth."
+msgstr "Праграма XUSCORD перадала нам узрост з вашага ўліковага запісу Apple або Google, і паводле яго вы дарослы, таму вам не трэба націскаць на кожны відарыс або відэа, каб паказаць іх. Гэта не змяняе вашу дату нараджэння."
 
 #. Setup wizard body explaining the push relay.
 #: src/features/app/components/setup/SetupPolicySteps.tsx
-msgid "The Fluxer apps for iOS and Android get notifications through a push relay that Fluxer runs, which passes them to Apple and Google. To use it, you accept the push relay privacy notice."
-msgstr "Праграмы Fluxer для iOS і Android атрымліваюць апавяшчэнні праз push-рэтранслятар, які працуе ў Fluxer і перадае іх Apple і Google. Каб ім карыстацца, вы прымаеце паведамленне пра прыватнасць push-рэтранслятара."
+msgid "The XUSCORD apps for iOS and Android get notifications through a push relay that XUSCORD runs, which passes them to Apple and Google. To use it, you accept the push relay privacy notice."
+msgstr "Праграмы XUSCORD для iOS і Android атрымліваюць апавяшчэнні праз push-рэтранслятар, які працуе ў XUSCORD і перадае іх Apple і Google. Каб ім карыстацца, вы прымаеце паведамленне пра прыватнасць push-рэтранслятара."
 
 #: src/features/channel/components/modals/UnaddableRecipientsConfirmModal.tsx
 msgid "The following people can't be added to this group DM:"
@@ -38129,8 +38129,8 @@ msgstr "Мова, на якой размаўляе большасць вашай
 
 #. Where the logo branding image appears and the recommended format, in the setup wizard. size is a file size such as 10 MB.
 #: src/features/app/components/setup/SetupBrandingAssetField.tsx
-msgid "The large image next to the sign-in form, which is always dark. On a phone it only shows next to the name, when there is no wordmark and the product name is not Fluxer. Use a square or wide PNG or SVG in light colors with a transparent background, at least 256 pixels tall and up to {size}."
-msgstr "Вялікі відарыс побач з формай уваходу, якая заўсёды цёмная. На тэлефоне ён паказваецца толькі побач з назвай, калі няма тэкставага лагатыпа і прадукт называецца не Fluxer. Выкарыстайце квадратны або шырокі PNG ці SVG светлых колераў на празрыстым фоне, вышынёй не менш за 256 пікселяў і памерам да {size}."
+msgid "The large image next to the sign-in form, which is always dark. On a phone it only shows next to the name, when there is no wordmark and the product name is not XUSCORD. Use a square or wide PNG or SVG in light colors with a transparent background, at least 256 pixels tall and up to {size}."
+msgstr "Вялікі відарыс побач з формай уваходу, якая заўсёды цёмная. На тэлефоне ён паказваецца толькі побач з назвай, калі няма тэкставага лагатыпа і прадукт называецца не XUSCORD. Выкарыстайце квадратны або шырокі PNG ці SVG светлых колераў на празрыстым фоне, вышынёй не менш за 256 пікселяў і памерам да {size}."
 
 #. Error modal body shown when revoking an invite fails; warns the user that the link may still be live.
 #. Error modal body shown when revoking an invite fails; warns the user that the link may still be live.
@@ -38288,8 +38288,8 @@ msgstr "Старонка ўваходу ў браўзеры на камп’ют
 
 #. Caption under the phone preview in the setup wizard branding step.
 #: src/features/app/components/setup/SetupBrandingPreview.tsx
-msgid "The sign-in page on a phone, in a mobile browser or the Fluxer mobile app."
-msgstr "Старонка ўваходу на тэлефоне: у мабільным браўзеры або ў мабільнай праграме Fluxer."
+msgid "The sign-in page on a phone, in a mobile browser or the XUSCORD mobile app."
+msgstr "Старонка ўваходу на тэлефоне: у мабільным браўзеры або ў мабільнай праграме XUSCORD."
 
 #. Error shown in the desktop app when a browser sign-in request expires before it is approved in the browser.
 #: src/features/auth/flow/browser_handoff/BrowserHandoffDescriptors.ts
@@ -38578,8 +38578,8 @@ msgstr "Пры загрузцы вэб-хукаў адбылася памылк�
 
 #. Shown above the list of CSS attributes in the "Reference" tab of the quick CSS editor.
 #: src/features/theme_settings/components/QuickCssReference.tsx
-msgid "These attributes don't change between Fluxer updates."
-msgstr "Гэтыя атрыбуты не змяняюцца паміж абнаўленнямі Fluxer."
+msgid "These attributes don't change between XUSCORD updates."
+msgstr "Гэтыя атрыбуты не змяняюцца паміж абнаўленнямі XUSCORD."
 
 #. Settings search synonym. Used to match this term when the user types it in the settings search bar.
 #: src/features/user/components/settings_utils/search_index/MyProfileIndex.ts
@@ -38619,8 +38619,8 @@ msgstr "Староннія"
 
 #. Error in the import-template form when the desktop app loaded the template from the third-party platform named by {theOtherPlatform} but its contents were not in the expected shape.
 #: src/features/guild/components/modals/add_guild_modal/shared.ts
-msgid "This {theOtherPlatform} template couldn't be read. It may use a format Fluxer doesn't support yet."
-msgstr "Не ўдалося прачытаць гэты шаблон {theOtherPlatform}. Магчыма, ён мае фармат, які Fluxer пакуль не падтрымлівае."
+msgid "This {theOtherPlatform} template couldn't be read. It may use a format XUSCORD doesn't support yet."
+msgstr "Не ўдалося прачытаць гэты шаблон {theOtherPlatform}. Магчыма, ён мае фармат, які XUSCORD пакуль не падтрымлівае."
 
 #. Section title in Settings > Themes on the desktop app, for choosing whether the current account uses the theme shared by every account.
 #: src/features/user/components/settings_utils/section_registry/ThemesSections.ts
@@ -38642,7 +38642,7 @@ msgstr "У гэтага ўліковага запісу яшчэ няма пар
 msgid "This account is not an admin of this instance. Sign in with an admin account to finish setup."
 msgstr "Гэты ўліковы запіс не з’яўляецца адміністратарам гэтага экзэмпляра. Каб завяршыць наладку, увайдзіце ва ўліковы запіс адміністратара."
 
-#. Error in the browser when the chosen account belongs to a different server than the app that asked to sign in. accountHost and requestHost are server addresses. productName is the app name, such as Fluxer.
+#. Error in the browser when the chosen account belongs to a different server than the app that asked to sign in. accountHost and requestHost are server addresses. productName is the app name, such as XUSCORD.
 #: src/features/auth/flow/auth_login_core/useDesktopHandoffFlow.ts
 msgid "This account is on {accountHost}, but the {productName} app is signing in to {requestHost}. Choose an account on {requestHost}."
 msgstr "Гэты ўліковы запіс знаходзіцца на {accountHost}, а праграма {productName} уваходзіць на {requestHost}. Выберыце ўліковы запіс на {requestHost}."
@@ -38719,8 +38719,8 @@ msgstr "Гэты браўзер не можа абразаць анімаван�
 
 #. Notice shown when the browser refuses to store app data and the app keeps it in memory for this tab.
 #: src/features/platform/hooks/useAppStorageDegradedNotice.ts
-msgid "This browser can't save Fluxer's data. You'll need to sign in again after you close it."
-msgstr "Гэты браўзер не можа захоўваць даныя Fluxer. Пасля яго закрыцця давядзецца ўвайсці зноў."
+msgid "This browser can't save XUSCORD's data. You'll need to sign in again after you close it."
+msgstr "Гэты браўзер не можа захоўваць даныя XUSCORD. Пасля яго закрыцця давядзецца ўвайсці зноў."
 
 #. Console warning line explaining that the browser console is meant for developers.
 #: src/features/devtools/utils/SelfXssNotice.ts
@@ -38842,8 +38842,8 @@ msgstr "Гэтага канала больш няма. Магчыма, яго ў
 
 #. Problem shown in the quick CSS editor on a generated class name. [data-flx] is CSS code and stays in English.
 #: src/features/theme_settings/editor/CssLint.ts
-msgid "This class name changes with every Fluxer update. Use a [data-flx] selector."
-msgstr "Гэта назва класа змяняецца з кожным абнаўленнем Fluxer. Выкарыстайце селектар [data-flx]."
+msgid "This class name changes with every XUSCORD update. Use a [data-flx] selector."
+msgstr "Гэта назва класа змяняецца з кожным абнаўленнем XUSCORD. Выкарыстайце селектар [data-flx]."
 
 #. Developer tools debug menu label. Internal-only surface for developers; translators may keep this terse.
 #: src/features/channel/components/channel_header_components/developer_tools/ToolsMenu.tsx
@@ -39170,7 +39170,7 @@ msgstr "Гэты відарыс не ўдалося захаваць. Націс
 msgid "This install is managed by your system. Update {productName} from your software center or package manager."
 msgstr "Гэтым усталяваннем кіруе ваша сістэма. Абнавіце {productName} праз цэнтр праграм або менеджар пакетаў."
 
-#. Status line in the desktop update window when the installed desktop app is missing files it needs to start. {appName} is the desktop app name (typically Fluxer).
+#. Status line in the desktop update window when the installed desktop app is missing files it needs to start. {appName} is the desktop app name (typically XUSCORD).
 #: src/features/platform/utils/DesktopLocaleBridge.ts
 msgid "This installation is incomplete. Reinstall {appName}"
 msgstr "Усталяванне незавершанае. Пераўсталюйце {appName}"
@@ -39221,8 +39221,8 @@ msgstr "Гэты экзэмпляр патрабуе выкарыстоўвац�
 
 #. Setup wizard explanation of why the sign-in method is fixed: the instance is older than username sign-in.
 #: src/features/app/components/setup/SetupWizardSteps.tsx
-msgid "This instance was upgraded from a version of Fluxer that used email sign-in, so it stays on email."
-msgstr "Гэты экзэмпляр абноўлены з версіі Fluxer, у якой уваход быў па электроннай пошце, таму ён застаецца на электроннай пошце."
+msgid "This instance was upgraded from a version of XUSCORD that used email sign-in, so it stays on email."
+msgstr "Гэты экзэмпляр абноўлены з версіі XUSCORD, у якой уваход быў па электроннай пошце, таму ён застаецца на электроннай пошце."
 
 #. Helper text shown on an invite embed while streaming privacy is active.
 #: src/features/channel/components/InviteEmbed.tsx
@@ -39605,10 +39605,10 @@ msgstr "Тэрмін дзеяння гэтай спасылкі для скід�
 msgid "This reset link has expired. Reset links last 1 hour. Please request a new one."
 msgstr "Тэрмін дзеяння гэтай спасылкі для скіду скончыўся. Спасылкі для скіду дзейнічаюць 1 гадзіну. Запытайце новую."
 
-#. Body of the first setup wizard screen. An instance is one installation of Fluxer run by the person reading this.
+#. Body of the first setup wizard screen. An instance is one installation of XUSCORD run by the person reading this.
 #: src/features/app/components/setup/SetupWizardSteps.tsx
-msgid "This sets up your instance, the copy of Fluxer you installed, and creates your account on it. It takes about five minutes. You can change most choices later in the admin panel, and a screen tells you when you can't."
-msgstr "Тут вы наладжваеце свой экзэмпляр, гэта значыць усталяваную вамі копію Fluxer, і ствараеце ў ім свой уліковы запіс. Гэта зойме каля пяці хвілін. Большасць рашэнняў можна змяніць пазней у панэлі адміністратара, а калі нешта змяніць будзе нельга, экран пра гэта папярэдзіць."
+msgid "This sets up your instance, the copy of XUSCORD you installed, and creates your account on it. It takes about five minutes. You can change most choices later in the admin panel, and a screen tells you when you can't."
+msgstr "Тут вы наладжваеце свой экзэмпляр, гэта значыць усталяваную вамі копію XUSCORD, і ствараеце ў ім свой уліковы запіс. Гэта зойме каля пяці хвілін. Большасць рашэнняў можна змяніць пазней у панэлі адміністратара, а калі нешта змяніць будзе нельга, экран пра гэта папярэдзіць."
 
 #. Label in the accessibility tab. Preserve {linkPreviewExampleUrl}; it is inserted by code.
 #: src/features/user/components/modals/tabs/AccessibilityTab.tsx
@@ -39620,14 +39620,14 @@ msgstr "Так выглядаюць спасылкі: {linkPreviewExampleUrl}"
 msgid "This sign-in link expired or was already used."
 msgstr "Тэрмін дзеяння гэтай спасылкі для ўваходу скончыўся, або яна ўжо выкарыстана."
 
-#. Error in the browser when the sign-in request from the desktop app no longer exists, because it expired or the app cancelled it. productName is the app name, such as Fluxer.
+#. Error in the browser when the sign-in request from the desktop app no longer exists, because it expired or the app cancelled it. productName is the app name, such as XUSCORD.
 #: src/features/auth/flow/auth_login_core/useDesktopHandoffFlow.ts
 msgid "This sign-in request expired or was cancelled in the {productName} app. Start again from the app."
 msgstr "Тэрмін дзеяння гэтага запыту на ўваход скончыўся, або яго скасавалі ў праграме {productName}. Пачніце зноў з праграмы."
 
 #. Error shown when the gateway this session is connected to does not support stage channels yet, for example during an update.
 #: src/features/voice/engine/media_engine_facade/shared.ts
-msgid "This stage can't be joined from this connection yet. Reload Fluxer and try again."
+msgid "This stage can't be joined from this connection yet. Reload XUSCORD and try again."
 msgstr ""
 
 #. Shown under the stage channel in the channel list for a few minutes after a live stage ended, and briefly in the voice panel spot when the end disconnected you.
@@ -41807,12 +41807,12 @@ msgstr "Да 4K пры 60 FPS"
 msgid "Up to 720p at 30 FPS"
 msgstr "Да 720p пры 30 FPS"
 
-#. Native desktop dialog body under the headline announcing a new version, shown on a Flatpak install. {appName} is the desktop app name (typically Fluxer).
+#. Native desktop dialog body under the headline announcing a new version, shown on a Flatpak install. {appName} is the desktop app name (typically XUSCORD).
 #: src/features/platform/utils/DesktopLocaleBridge.ts
 msgid "Update {appName} from your software center."
 msgstr "Абнавіце {appName} праз цэнтр праграм."
 
-#. Native desktop dialog body under the headline announcing a new version, shown on a Linux install managed by a package manager such as a deb, rpm or AUR package. {appName} is the desktop app name (typically Fluxer).
+#. Native desktop dialog body under the headline announcing a new version, shown on a Linux install managed by a package manager such as a deb, rpm or AUR package. {appName} is the desktop app name (typically XUSCORD).
 #: src/features/platform/utils/DesktopLocaleBridge.ts
 msgid "Update {appName} with your package manager, or download the new version."
 msgstr "Абнавіце {appName} праз менеджар пакетаў або спампуйце новую версію."
@@ -41913,7 +41913,7 @@ msgstr "Абнаўленні ўжо ў дарозе!"
 msgid "Updates from this channel will stop arriving here. Messages already delivered stay. You can follow it again from the announcement channel."
 msgstr "Абнаўленні з гэтага канала больш не будуць сюды прыходзіць. Ужо дастаўленыя паведамленні застануцца. Падпісацца зноў можна з канала аб’яў."
 
-#. Status line in the desktop update window while a new version of the desktop app downloads. {appName} is the desktop app name (typically Fluxer).
+#. Status line in the desktop update window while a new version of the desktop app downloads. {appName} is the desktop app name (typically XUSCORD).
 #: src/features/platform/utils/DesktopLocaleBridge.ts
 msgid "Updating {appName}…"
 msgstr "Абнаўленне {appName}…"
@@ -42355,7 +42355,7 @@ msgstr "Выкарыстоўваць прамы доступ да прылад �
 msgid "Use email instead"
 msgstr "Выкарыстаць электронную пошту"
 
-#. Permission description in the channel-scoped permissions editor for the Use External Emoji permission. "Other communities" means custom emoji uploaded in a different Fluxer community.
+#. Permission description in the channel-scoped permissions editor for the Use External Emoji permission. "Other communities" means custom emoji uploaded in a different XUSCORD community.
 #: src/features/permissions/utils/PermissionLabelDescriptors.ts
 msgid "Use emoji from other communities in this channel."
 msgstr "Выкарыстоўваць эмодзі з іншых суполак у гэтым канале."
@@ -42365,7 +42365,7 @@ msgstr "Выкарыстоўваць эмодзі з іншых суполак �
 msgid "Use emoji from other communities with {premiumProductName}"
 msgstr "Выкарыстоўвайце эмодзі з іншых суполак з {premiumProductName}"
 
-#. Permission description in the role/permission editor for the Use External Emoji permission. "Other communities" means custom emoji uploaded in a different Fluxer community.
+#. Permission description in the role/permission editor for the Use External Emoji permission. "Other communities" means custom emoji uploaded in a different XUSCORD community.
 #: src/features/permissions/utils/PermissionLabelDescriptors.ts
 msgid "Use emoji from other communities."
 msgstr "Выкарыстоўваць эмодзі з іншых суполак."
@@ -42430,7 +42430,7 @@ msgstr "Выкарыстоўвайце ключы доступу, каб ува�
 msgid "Use selection"
 msgstr "Выкарыстаць вылучанае"
 
-#. Permission description in the channel-scoped permissions editor for the Use External Stickers permission. "Other communities" means stickers uploaded in a different Fluxer community.
+#. Permission description in the channel-scoped permissions editor for the Use External Stickers permission. "Other communities" means stickers uploaded in a different XUSCORD community.
 #: src/features/permissions/utils/PermissionLabelDescriptors.ts
 msgid "Use stickers from other communities in this channel."
 msgstr "Выкарыстоўваць стыкеры з іншых суполак у гэтым канале."
@@ -42440,7 +42440,7 @@ msgstr "Выкарыстоўваць стыкеры з іншых суполак
 msgid "Use stickers from other communities with {premiumProductName}"
 msgstr "Выкарыстоўвайце стыкеры з іншых суполак з падпіскай {premiumProductName}"
 
-#. Permission description in the role/permission editor for the Use External Stickers permission. "Other communities" means stickers uploaded in a different Fluxer community.
+#. Permission description in the role/permission editor for the Use External Stickers permission. "Other communities" means stickers uploaded in a different XUSCORD community.
 #: src/features/permissions/utils/PermissionLabelDescriptors.ts
 msgid "Use stickers from other communities."
 msgstr "Выкарыстоўваць стыкеры з іншых суполак."
@@ -42450,10 +42450,10 @@ msgstr "Выкарыстоўваць стыкеры з іншых суполак
 msgid "Use the desktop app theme for this account"
 msgstr "Выкарыстоўваць для гэтага ўліковага запісу тэму праграмы для камп’ютара"
 
-#. Accessible label for the official Fluxer instance option.
+#. Accessible label for the official XUSCORD instance option.
 #: src/features/auth/flow/instance_selector/InstancePickerRows.tsx
-msgid "Use the official Fluxer instance"
-msgstr "Выкарыстаць афіцыйны экзэмпляр Fluxer"
+msgid "Use the official XUSCORD instance"
+msgstr "Выкарыстаць афіцыйны экзэмпляр XUSCORD"
 
 #. Settings search entry description. One-line summary of what the settings search entry controls.
 #: src/features/user/components/settings_utils/search_index/DesktopSettingsIndex.ts
@@ -42588,7 +42588,7 @@ msgstr "Элементы кіравання карыстальніка"
 msgid "User debug"
 msgstr "Адладка карыстальніка"
 
-#. Field label on the details step of the DSA report form (user report). Optional Fluxer user snowflake ID. "ID" is conventional.
+#. Field label on the details step of the DSA report form (user report). Optional XUSCORD user snowflake ID. "ID" is conventional.
 #: src/features/moderation/components/report/ReportStepDetails.tsx
 msgid "User ID (optional)"
 msgstr "ID карыстальніка (неабавязкова)"
@@ -43742,22 +43742,22 @@ msgstr "У Wayland акном выбару кіруе xdg-desktop-portal, які
 msgid "Wayland's xdg-desktop-portal owns the picker and shows every window and display together. There is no flag that filters it to windows only. Press \"Open system picker\", then choose a window there to get per-app audio."
 msgstr "У Wayland акном выбару кіруе xdg-desktop-portal, які паказвае ўсе вокны і экраны разам. Няма сцяжка, які пакідае ў ім толькі вокны. Націсніце «Адкрыць сістэмны выбар», а потым выберыце там акно, каб атрымаць гук асобнай праграмы."
 
-#. Hint under the checkbox "Welcome me in #operators" in the dialog where a Visionary turns on the Operator Pass that comes with Visionary. Turn on your pass means the button in that dialog that switches the pass on, nothing is bought. Fluxer Labs is the name of a community on Fluxer, keep it as is. #operators is a channel there, keep it as is. Left or were removed from Fluxer Labs before means the person left the Fluxer Labs community, or was removed from it, at any time in the past.
+#. Hint under the checkbox "Welcome me in #operators" in the dialog where a Visionary turns on the Operator Pass that comes with Visionary. Turn on your pass means the button in that dialog that switches the pass on, nothing is bought. Fluxer Labs is the name of a community on XUSCORD, keep it as is. #operators is a channel there, keep it as is. Left or were removed from Fluxer Labs before means the person left the Fluxer Labs community, or was removed from it, at any time in the past.
 #: src/features/premium/components/operator_pass/OperatorPassLabsGreetingField.tsx
 msgid "We add you to Fluxer Labs when you turn on your pass, unless you left or were removed from Fluxer Labs before. With this on, we welcome you by name in #operators soon after."
 msgstr "Калі вы ўключаеце пропуск, мы дадаём вас у Fluxer Labs, калі толькі вы раней не пакінулі Fluxer Labs і вас адтуль не выдалілі. Калі гэта ўключана, неўзабаве мы прывітаем вас па імені ў #operators."
 
-#. Hint under the checkbox or switch "Welcome me in #operators". Fluxer Labs is the name of a community on Fluxer, keep it as is. #operators is a channel there, keep it as is. Left or were removed from Fluxer Labs before means the person left the Fluxer Labs community, or was removed from it, at any time in the past.
+#. Hint under the checkbox or switch "Welcome me in #operators". Fluxer Labs is the name of a community on XUSCORD, keep it as is. #operators is a channel there, keep it as is. Left or were removed from Fluxer Labs before means the person left the Fluxer Labs community, or was removed from it, at any time in the past.
 #: src/features/premium/components/operator_pass/OperatorPassLabsGreetingField.tsx
 msgid "We add you to Fluxer Labs when your pass is delivered, unless you left or were removed from Fluxer Labs before. With this on, we welcome you by name in #operators soon after."
 msgstr "Калі ваш пропуск выдадзены, мы дадаём вас у Fluxer Labs, калі толькі вы раней не пакінулі Fluxer Labs і вас адтуль не выдалілі. Калі гэта ўключана, неўзабаве мы прывітаем вас па імені ў #operators."
 
-#. Error under the certificate name fields when the server turned a name down, for example because it looks like it comes from Fluxer or another brand, or because it has characters such as emoji that the certificate cannot print. Never say which rule matched.
+#. Error under the certificate name fields when the server turned a name down, for example because it looks like it comes from XUSCORD or another brand, or because it has characters such as emoji that the certificate cannot print. Never say which rule matched.
 #: src/features/premium/components/operator_pass/OperatorPassCertificateNamesField.tsx
 msgid "We can't print this name on a certificate. Please choose another one."
 msgstr "Мы не можам надрукаваць гэта імя на сертыфікаце. Выберыце іншае."
 
-#. Error under the Operators' wall name field when the server turned the name down, for example because it looks like it comes from Fluxer or another brand. Never say which rule matched.
+#. Error under the Operators' wall name field when the server turned the name down, for example because it looks like it comes from XUSCORD or another brand. Never say which rule matched.
 #: src/features/premium/components/operator_pass/OperatorPassWallNameField.tsx
 msgid "We can't show this name on the Operators' wall. Please choose another one."
 msgstr "Мы не можам паказаць гэта імя на сцяне аператараў. Выберыце іншае."
@@ -43866,10 +43866,10 @@ msgstr "Не ўдалося выдаліць узрост, атрыманы ад
 msgid "We couldn't save that theme."
 msgstr "Не ўдалося захаваць гэту тэму."
 
-#. Body of the dialog shown before removing the age that the Fluxer app for iPhone, iPad or Android sent from the Apple or Google account. App Attest is an Apple product name and stays in English.
+#. Body of the dialog shown before removing the age that the XUSCORD app for iPhone, iPad or Android sent from the Apple or Google account. App Attest is an Apple product name and stays in English.
 #: src/features/user/components/modals/tabs/privacy_safety_tab/AgeRangeSection.tsx
-msgid "We delete what your Apple or Google account shared, the time we got it and the App Attest keys for your Apple devices. Images and videos in 18+ channels may start blurred again, and you can still click one to show it. The Fluxer app may send the age again later if your Apple or Google account still shares it with Fluxer."
-msgstr "Мы выдалім тое, чым падзяліўся ваш уліковы запіс Apple або Google, час, калі мы гэта атрымалі, і ключы App Attest для вашых прылад Apple. Відарысы і відэа ў каналах 18+ могуць зноў быць спачатку размытымі, і вы па-ранейшаму можаце націснуць на відарыс або відэа, каб паказаць яго. Праграма Fluxer можа пазней зноў перадаць узрост, калі ваш уліковы запіс Apple або Google усё яшчэ дзеліцца ім з Fluxer."
+msgid "We delete what your Apple or Google account shared, the time we got it and the App Attest keys for your Apple devices. Images and videos in 18+ channels may start blurred again, and you can still click one to show it. The XUSCORD app may send the age again later if your Apple or Google account still shares it with XUSCORD."
+msgstr "Мы выдалім тое, чым падзяліўся ваш уліковы запіс Apple або Google, час, калі мы гэта атрымалі, і ключы App Attest для вашых прылад Apple. Відарысы і відэа ў каналах 18+ могуць зноў быць спачатку размытымі, і вы па-ранейшаму можаце націснуць на відарыс або відэа, каб паказаць яго. Праграма XUSCORD можа пазней зноў перадаць узрост, калі ваш уліковы запіс Apple або Google усё яшчэ дзеліцца ім з XUSCORD."
 
 #. Modal body for existing-subscription block. Directs the user to the billing portal and addresses the just-paid race case. Keep plain and reassuring.
 #: src/features/app/components/dialogs/components/plutonium/hooks/useCheckoutActions.tsx
@@ -44158,7 +44158,7 @@ msgstr "Вэб-хукі"
 msgid "Webhooks updated"
 msgstr "Вэб-хукі абноўлены"
 
-#. Native Help submenu item that opens the Fluxer marketing website.
+#. Native Help submenu item that opens the XUSCORD marketing website.
 #: src/features/platform/utils/DesktopLocaleBridge.ts
 msgid "Website"
 msgstr "Сайт"
@@ -44183,7 +44183,7 @@ msgstr "З вяртаннем"
 msgid "Welcome in, {username}!"
 msgstr "Сардэчна запрашаем, {username}!"
 
-#. Checkbox and switch label, on by default. When on, the Fluxer system account welcomes the person by name in #operators, a channel in the Fluxer Labs community, once their Operator Pass is delivered. Keep #operators as is, it is the channel name.
+#. Checkbox and switch label, on by default. When on, the XUSCORD system account welcomes the person by name in #operators, a channel in the Fluxer Labs community, once their Operator Pass is delivered. Keep #operators as is, it is the channel name.
 #: src/features/premium/components/operator_pass/OperatorPassLabsGreetingField.tsx
 msgid "Welcome me in #operators"
 msgstr "Прывітайце мяне ў #operators"
@@ -44192,7 +44192,7 @@ msgstr "Прывітайце мяне ў #operators"
 msgid "Welcome to {channelDisplayName}"
 msgstr "Сардэчна запрашаем у {channelDisplayName}"
 
-#. Premium onboarding nagbar body. {premiumProductFullName} is the full premium product name, such as Fluxer Plutonium. {premiumProductName} is the short product name.
+#. Premium onboarding nagbar body. {premiumProductFullName} is the full premium product name, such as XUSCORD Plutonium. {premiumProductName} is the short product name.
 #: src/features/app/components/layout/app_layout/nagbars/PremiumOnboardingNagbar.tsx
 msgid "Welcome to {premiumProductFullName}. See all {premiumProductName} features and manage your subscription."
 msgstr "Сардэчна запрашаем у {premiumProductFullName}. Паглядзіце ўсе функцыі {premiumProductName} і кіруйце падпіскай."
@@ -44852,7 +44852,7 @@ msgstr "У вас ужо максімальная колькасць падкл�
 msgid "You already have this connection."
 msgstr "У вас ужо ёсць гэта падключэнне."
 
-#. External link warning title. productName is the Fluxer product name.
+#. External link warning title. productName is the XUSCORD product name.
 #: src/features/messaging/components/modals/ExternalLinkWarningModal.tsx
 msgid "You are about to leave {productName}"
 msgstr "Вы пакідаеце {productName}"
@@ -44973,9 +44973,9 @@ msgstr "Вы можаце атрымаць поўнае вяртанне гро�
 msgid "You can get a full refund until {date}. This also ends your subscription right away."
 msgstr "Вы можаце атрымаць поўнае вяртанне грошай да {date} уключна. Пры гэтым ваша падпіска адразу спыніцца."
 
-#. Nagbar body shown on every device, telling people that the Fluxer app for phones and tablets can be installed from the App Store and Google Play. Two buttons with the store names follow it. {appStore} is the store brand name App Store and {googlePlay} is the store brand name Google Play, both must stay as is. Keep Fluxer, iPhone, iPad and Android untranslated. Keep the tone calm and plain.
+#. Nagbar body shown on every device, telling people that the XUSCORD app for phones and tablets can be installed from the App Store and Google Play. Two buttons with the store names follow it. {appStore} is the store brand name App Store and {googlePlay} is the store brand name Google Play, both must stay as is. Keep XUSCORD, iPhone, iPad and Android untranslated. Keep the tone calm and plain.
 #: src/features/app/components/layout/app_layout/nagbars/MobileAppNagbar.tsx
-msgid "You can get the Fluxer app for iPhone, iPad and Android on the {appStore} and {googlePlay}."
+msgid "You can get the XUSCORD app for iPhone, iPad and Android on the {appStore} and {googlePlay}."
 msgstr ""
 
 #. Line under "Full refund" in the Payments settings. {amount} is the price paid, with currency, and {date} is the last day of the refund window, such as Nov 2, 2026. Both are filled in by code.
@@ -45013,8 +45013,8 @@ msgstr "Пропуск можна перадаць толькі сябру. Сп
 
 #. Error when you try to pass an Operator Pass on to someone you are not friends with.
 #: src/features/premium/components/operator_pass/OperatorPassPassItOnModal.tsx
-msgid "You can only pass this on to one of your friends on Fluxer."
-msgstr "Перадаць гэта можна толькі камусьці з вашых сяброў у Fluxer."
+msgid "You can only pass this on to one of your friends on XUSCORD."
+msgstr "Перадаць гэта можна толькі камусьці з вашых сяброў у XUSCORD."
 
 #. Footnote on the Plutonium page about custom username tags. Keep Mina#4821, mina#4821 and #0000 unchanged. visionaryLink is a link whose text is "Learn more about Visionary".
 #: src/features/premium/components/plutonium_page/PlutoniumPageMessages.ts
@@ -46435,7 +46435,7 @@ msgstr "Вашы пропускі"
 msgid "Your passes, your certificate and your spot on the Operators' wall"
 msgstr "Вашы пропускі, ваш сертыфікат і ваша месца на сцяне аператараў"
 
-#. Error shown when a passkey or security key prompt fails for a reason Fluxer has no specific message for. {detail} is a technical error code such as UnknownError or com.apple.AuthenticationServices.AuthorizationError 1004. Keep {detail} unchanged.
+#. Error shown when a passkey or security key prompt fails for a reason XUSCORD has no specific message for. {detail} is a technical error code such as UnknownError or com.apple.AuthenticationServices.AuthorizationError 1004. Keep {detail} unchanged.
 #: src/features/auth/utils/PasskeyErrorMessages.ts
 msgid "Your passkey or security key couldn't finish the request. Try again, and if it keeps failing, contact support with this error: {detail}"
 msgstr "Ваш ключ доступу або ключ бяспекі не змог завяршыць запыт. Паспрабуйце яшчэ раз, а калі не атрымаецца, звярніцеся ў службу падтрымкі з гэтай памылкай: {detail}"

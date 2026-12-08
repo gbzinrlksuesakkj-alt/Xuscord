@@ -64,7 +64,7 @@ const MORE_SHORTCUT_OPTIONS_DESCRIPTOR = msg({
 });
 const GLOBAL_SHORTCUT_DESCRIPTOR = msg({
 	message: 'Global keybind',
-	comment: 'Toggle in the keybinds tab. When on, the shortcut works even when Fluxer is not focused. Keep it concise.',
+	comment: 'Toggle in the keybinds tab. When on, the shortcut works even when XUSCORD is not focused. Keep it concise.',
 });
 export const DefaultShortcutRow: React.FC<{
 	row: ShortcutRowModel;

@@ -67,7 +67,7 @@ const INVITES_DISABLED_RAID_MESSAGE_DESCRIPTOR = msg({
 	message:
 		'Invites to {communityName} are currently disabled because {productName} detected a potential raid. New people cannot join right now.',
 	comment:
-		'Guild nagbar body shown when invite links are paused because raid detection is active. {communityName} is the community name and {productName} is Fluxer.',
+		'Guild nagbar body shown when invite links are paused because raid detection is active. {communityName} is the community name and {productName} is XUSCORD.',
 });
 const INVITES_DISABLED_MESSAGE_DESCRIPTOR = msg({
 	message: 'Invites to {communityName} are currently disabled',
@@ -86,7 +86,7 @@ const GUILD_MFA_REQUIREMENT_MESSAGE_DESCRIPTOR = msg({
 const STAFF_ONLY_GUILD_MESSAGE_DESCRIPTOR = msg({
 	message: '{communityName} is currently only accessible to {productName} staff members',
 	comment:
-		'Guild nagbar body shown for staff-only communities. {communityName} is the community name and {productName} is Fluxer.',
+		'Guild nagbar body shown for staff-only communities. {communityName} is the community name and {productName} is XUSCORD.',
 });
 const MANAGE_COMMUNITY_FEATURES_DESCRIPTOR = msg({
 	message: 'Manage community features',

@@ -22,7 +22,7 @@ const EXTERNAL_LINK_WARNING_DESCRIPTOR = msg({
 });
 const LEAVING_PRODUCT_DESCRIPTOR = msg({
 	message: 'You are about to leave {productName}',
-	comment: 'External link warning title. productName is the Fluxer product name.',
+	comment: 'External link warning title. productName is the XUSCORD product name.',
 });
 export const ExternalLinkWarningModal = observer(({url}: {url: string}) => {
 	const {i18n} = useLingui();

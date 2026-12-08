@@ -33,7 +33,7 @@ const REPORTED_USER_TAG_OPTIONAL_DESCRIPTOR = msg({
 const USER_ID_OPTIONAL_DESCRIPTOR = msg({
 	message: 'User ID (optional)',
 	comment:
-		'Field label on the details step of the DSA report form (user report). Optional Fluxer user snowflake ID. "ID" is conventional.',
+		'Field label on the details step of the DSA report form (user report). Optional XUSCORD user snowflake ID. "ID" is conventional.',
 });
 const REPORTED_USERNAME_OPTIONAL_DESCRIPTOR = msg({
 	message: "Reported user's username (optional)",

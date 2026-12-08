@@ -29,27 +29,27 @@ const SCREEN_PERMISSION_REQUIRED_DESCRIPTOR = msg({
 const MICROPHONE_DESKTOP_DESCRIPTOR = msg({
 	message:
 		'{productName} needs access to your microphone. Allow microphone access in your operating system privacy settings and restart the app.',
-	comment: 'Body of the microphone-permission-denied modal on Windows and Linux. {productName} is Fluxer.',
+	comment: 'Body of the microphone-permission-denied modal on Windows and Linux. {productName} is XUSCORD.',
 });
 const MICROPHONE_WEB_DESCRIPTOR = msg({
 	message:
 		'{productName} needs access to your microphone to enable voice chat. Grant microphone permission in your browser settings and try again.',
-	comment: 'Body of the microphone-permission-denied modal on web. {productName} is Fluxer.',
+	comment: 'Body of the microphone-permission-denied modal on web. {productName} is XUSCORD.',
 });
 const CAMERA_DESKTOP_DESCRIPTOR = msg({
 	message:
 		'{productName} needs access to your camera. Allow camera access in your operating system privacy settings and restart the app.',
-	comment: 'Body of the camera-permission-denied modal on Windows and Linux. {productName} is Fluxer.',
+	comment: 'Body of the camera-permission-denied modal on Windows and Linux. {productName} is XUSCORD.',
 });
 const CAMERA_WEB_DESCRIPTOR = msg({
 	message:
 		'{productName} needs access to your camera to enable video chat. Grant camera permission in your browser settings and try again.',
-	comment: 'Body of the camera-permission-denied modal on web. {productName} is Fluxer.',
+	comment: 'Body of the camera-permission-denied modal on web. {productName} is XUSCORD.',
 });
 const SCREEN_DESCRIPTOR = msg({
 	message:
 		'{productName} needs screen recording access. Allow screen recording in your operating system privacy settings and restart the app.',
-	comment: 'Body of the screen-permission-denied modal on non-mac desktop platforms. {productName} is Fluxer.',
+	comment: 'Body of the screen-permission-denied modal on non-mac desktop platforms. {productName} is XUSCORD.',
 });
 
 const titleDescriptorForKind = (kind: MediaPermissionBlockedKind) => {

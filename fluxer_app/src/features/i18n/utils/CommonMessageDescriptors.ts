@@ -630,7 +630,7 @@ export const SUBMIT_FEEDBACK_DESCRIPTOR = msg({
 export const DONATE_DESCRIPTOR = msg({
 	message: 'Donate',
 	comment:
-		'Settings menu entry that opens the donation page on the website, where people can give money to support Fluxer.',
+		'Settings menu entry that opens the donation page on the website, where people can give money to support XUSCORD.',
 });
 export const OPENS_IN_BROWSER_DESCRIPTOR = msg({
 	message: 'Opens in your browser',
@@ -872,7 +872,7 @@ export const INSTANCE_URL_DESCRIPTOR = msg({
 });
 export const OFFICIAL_INSTANCE_DESCRIPTOR = msg({
 	message: 'Official instance',
-	comment: 'Accessible label for identifying the official Fluxer instance.',
+	comment: 'Accessible label for identifying the official XUSCORD instance.',
 });
 export const CODE_DESCRIPTOR = msg({
 	message: 'Code',

@@ -883,7 +883,7 @@ export async function captureNativeAudioTrackForWindowPid(targetPid: number): Pr
 		});
 	} catch (error) {
 		const detail = getNativeAudioErrorDetail(error);
-		const refusedSelf = /Refusing to capture native audio from (?:own|Fluxer) process/.test(detail);
+		const refusedSelf = /Refusing to capture native audio from (?:own|XUSCORD) process/.test(detail);
 		setLastArmFailure({
 			platform: electronApi.platform,
 			sourceMode: 'specific',
@@ -891,7 +891,7 @@ export async function captureNativeAudioTrackForWindowPid(targetPid: number): Pr
 			detail,
 		});
 		if (refusedSelf) {
-			logger.debug('Native window audio capture refused for Fluxer-owned process', {targetPid, detail});
+			logger.debug('Native window audio capture refused for XUSCORD-owned process', {targetPid, detail});
 		} else {
 			logger.warn('Cannot capture native window audio track: native audio start failed', {error, targetPid});
 		}

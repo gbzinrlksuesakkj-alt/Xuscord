@@ -193,7 +193,7 @@ export async function reconfigureActiveLinuxAppShareAudio(
 	const electronApi = getElectronAPI();
 	if (electronApi?.platform !== 'linux') return false;
 	if (ActiveScreenShareSource.isOwnWindow()) {
-		logger.warn('Refusing to route audio into a Fluxer-owned window share');
+		logger.warn('Refusing to route audio into a XUSCORD-owned window share');
 		await stopActiveLinuxScreenShareAudioLink();
 		return false;
 	}
@@ -449,7 +449,7 @@ async function runConfiguredDisplayScreenShare(
 		let nativeAudioArmed = false;
 		const isOwnWindowShare = options?.isOwnWindow === true && sourceId?.startsWith('window:');
 		if (isOwnWindowShare && requestedAudio) {
-			logger.warn('Fluxer-owned window audio is excluded from screen share capture; continuing video-only', {
+			logger.warn('XUSCORD-owned window audio is excluded from screen share capture; continuing video-only', {
 				sourceId,
 				platform: electronApi.platform,
 			});
@@ -530,7 +530,7 @@ async function runConfiguredDisplayScreenShare(
 			}));
 			if (requestedNativePickerAudioOnLinux && options?.preferredDisplaySurface === 'window') {
 				logger.debug(
-					'Wayland window share cannot identify the shared window; capturing the desktop mix without Fluxer instead',
+					'Wayland window share cannot identify the shared window; capturing the desktop mix without XUSCORD instead',
 					{sourceMode},
 				);
 			}

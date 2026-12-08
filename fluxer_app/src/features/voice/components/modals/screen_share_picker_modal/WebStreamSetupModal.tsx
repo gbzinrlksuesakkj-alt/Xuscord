@@ -71,7 +71,7 @@ const SHARE_AUDIO_HINT_DESCRIPTOR = msg({
 const PREVIEW_IMAGE_DESCRIPTOR = msg({
 	message: 'Share a preview image',
 	comment:
-		'Switch label in the web stream setup modal. When on, Fluxer uploads a still image of the stream so people can see it before watching.',
+		'Switch label in the web stream setup modal. When on, XUSCORD uploads a still image of the stream so people can see it before watching.',
 });
 const PREVIEW_IMAGE_HINT_DESCRIPTOR = msg({
 	message: 'People can see a still image of what you share before they start watching.',
